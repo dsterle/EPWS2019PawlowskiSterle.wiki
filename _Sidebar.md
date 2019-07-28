@@ -1,1 +1,1 @@
-*(Hi) [www.google.de]
+*(Hi)[www.google.de]
