@@ -1,1 +1,1 @@
-* (Hi)[www.google.de]
+* [Home](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki)
