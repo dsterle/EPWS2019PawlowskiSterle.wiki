@@ -1,0 +1,1 @@
+*(Hi) [www.google.de]
