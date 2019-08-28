@@ -6,3 +6,12 @@ Man kann mithilfe des Webbrowsers nach BLE Beacons scannen, ohne eine App instal
 
 ### Idee NFC
 
+Unsere Idee ist, dass der Nutzer bei einem Museumsbesuch sein Handy in der Hosentasche lassen kann und mit diesem nur über Kopfhörer verbunden ist. Sobald der Nutzer nun ein externes Gerät oder einen Chip vor ein Gemälde hält, so öffnet sich im Internetbrowser eine Seite und eine Audiodatei beginnt zu spielen. Der Nutzer soll hierbei keine Anwendung extra installieren müssen, sondern lediglich die Website des Cranach Archivs aufrufen müssen.
+
+> Unsere Idee ist dieses Konzept mit NFC umzusetzen, bei der der Nutzer einen Microcontroller mit NFC-Lesegerät vom Museum erhält und mit diesem NFC-Tags an den jeweiligen Gemälden scannen kann.
+
+### Javascript Framework VueJS
+
+Das Problem ist, dass für eine Reihe aus Gemälden einen ähnlichen Screen erzeugen wollen. Das Bild soll immer an der selben Stelle stehen, der Titel soll immer gleich zentriert sein usw... Also brauchen wir eine Technologie, mit der man Screenelemente generalisieren kann und auf unterschiedlichen Content übertragen kann, ohne jedes mal das Design und die Funktionen neu zu erstelen.
+
+> Wir haben uns für VueJS entschieden, da wir bereits in der Vorlesung einen Workshop dazu gemacht hatten und uns ein wenig genauer in dieses Framework hineinlesen wollen. Des Weiteren hat uns die Dokumentation von VueJS sehr zugesagt. Zur Auswahl stand noch ReactJS, welches für unsere Zwecke jedoch etwas zu umfangreich ist.
