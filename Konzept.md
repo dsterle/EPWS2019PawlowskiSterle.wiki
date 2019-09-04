@@ -1,1 +1,1 @@
-Unser Konzept
+![](https://github.com/dsterle/cranach_erweiterte_interaktion/blob/master/_material/konzept.png)
