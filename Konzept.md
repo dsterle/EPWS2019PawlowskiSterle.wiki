@@ -1,1 +1,1 @@
-![](https://github.com/dsterle/cranach_erweiterte_interaktion/blob/master/_material/konzept.png)
+![Bild von unserem Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/blob/master/_material/konzept.png)
