@@ -1,3 +1,9 @@
+### QR-Code
+
+Der Nutzer soll Informationen über ein Gemälde auf seinem Smartphone angezeigt bekommen. Unsere Idee ist ein QR-Code neben den Gemälden, der eine URL spezifiziert. Sobald man diesen scannt wird auf dem Smartphone die URL geöffnet.
+
+> Wir haben uns gegen diese Idee entschieden, da zum einen nicht jeder Nutzer einen QR-Code Scanner installiert hat und zum anderen die User Journey sehr kompliziert ist: QR-Code Scanner suchen vor ein Gemälde halten, eventuell ist das Licht schlecht oder andere Leute versperren den Weg usw...
+
 ### Idee Bluetooth Beacons
 
 Man kann mithilfe des Webbrowsers nach BLE Beacons scannen, ohne eine App instaliert haben zu müssen. Der Benutezr soll also nur eine Website öffnen und somit nach in der Nähe liegenden Beacons scannen können.
