@@ -1,5 +1,7 @@
 ![Bild von unserem Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/blob/master/_material/konzept.png)
 
+
+
 ### User Journey
 
 Als allererstes bekommt der Benutzer das Passwort für das WLAN-Netzwerk des Museums und kann sich mit diesem verbinden.
