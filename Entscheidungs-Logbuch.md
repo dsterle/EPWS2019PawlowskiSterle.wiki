@@ -16,6 +16,10 @@ Das Problem ist, dass wir für eine Reihe aus Gemälden einen ähnlichen Screen 
 
 > Wir haben uns für VueJS entschieden, da wir bereits in der Vorlesung einen Workshop dazu gemacht hatten und uns ein wenig genauer in dieses Framework hineinlesen wollen. Des Weiteren hat uns die Dokumentation von VueJS sehr zugesagt. Zur Auswahl stand noch ReactJS, welches für unsere Zwecke jedoch etwas zu umfangreich ist.
 
+### Designentscheidungen
+
+> Wir haben uns für einen Mobile First Ansatz entschieden, da der Nutzer im Museum im wahrscheinlichsten Fall die Anwendung mit dem Smartphone bedient. Unsere Anwendung ist darauf ausgelegt, dass der Nutzer im Idealfall sein Smartphone in der Hosentasche lassen kann und sich die spezifischen Informationen zu einem Gemälde über Kopfhörer anhören kann, indem er lediglich den NFC-Tag vor einen Microcontroller hält. Der zweite Anwendungsfall wäre, dass der Nutzer sich lieber die Informationen durchlesen möchte. Für diesen Fall werden auf der Website nicht nur Audiodateien abgespielt, sondern die Informationen werden auch visuell dargestellt. Unsere Anwendung ist derzeit noch nicht responsive, wäre aber, sollten wir das Projekt über längeren Zeitraum verfolgen, eine Überlegung wert (eventuell hat der Nutzer ein iPad, oder eine Smartwatch, ...).
+
 ### Idee NFC
 
 Unsere Idee ist, dass der Nutzer bei einem Museumsbesuch sein Handy in der Hosentasche lassen kann und mit diesem nur über Kopfhörer verbunden ist. Sobald der Nutzer nun ein externes Gerät oder einen Chip vor ein Gemälde hält, so öffnet sich im Internetbrowser eine Seite und eine Audiodatei beginnt zu spielen. Der Nutzer soll hierbei keine Anwendung extra installieren müssen, sondern lediglich die Website des Cranach Archivs aufrufen müssen.
