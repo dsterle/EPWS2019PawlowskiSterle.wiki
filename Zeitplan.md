@@ -7,3 +7,4 @@
 | <ul><li>Recherche über geeignete Pin-verknüpfung zwischen NFC-Reader und ESP-32</li></ul> | 4 Tage | https://www.instructables.com/id/ESP32-With-RFID-Access-Control/|
 | <ul><li>Implementierung des NFC-Teils (reading, writing, checking)</li></ul> | 5 Tage | https://www.instructables.com/id/RFID-Tag-Reading-and-Writing-TfCD-Project/ <br> |
 | <ul><li>Implementierung des Frontend-Teils</li></ul> | 29 Tage | |
+| <ul><li>Recherche über Möglichkeit auf Buttons von Kopfhörern zu reagieren</li></ul> | 2 Tage | https://github.com/gnaudio/jabra-browser-integration <br> https://stackoverflow.com/questions/53467169/bluetooth-headphones-button-event-detection-in-javascript <br> https://developer.mozilla.org/en-US/docs/Archive/B2G_OS/API/Audio_Channels_API/Using_the_AudioChannels_API|
