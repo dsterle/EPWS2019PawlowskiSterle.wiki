@@ -6,3 +6,4 @@
 | <ul><li>Recherche über geeignete Library für einen NFC-Reader, um diesen mit dem ESP-32 zu verbinden</li><li> Testcoding </li></ul> | 4 Tage | https://www.instructables.com/id/MFRC522-RFID-Reader-Interfaced-With-NodeMCU/ <br> https://steemit.com/utopian-io/@drencolha/mfrc522-rfid-reader-arduino-library-setup-and-functions-usage-shown-with-an-example-project-tutorial|
 | <ul><li>Recherche über geeignete Pin-verknüpfung zwischen NFC-Reader und ESP-32</li></ul> | 4 Tage | https://www.instructables.com/id/ESP32-With-RFID-Access-Control/|
 | <ul><li>Implementierung des NFC-Teils (reading, writing, checking)</li></ul> | 5 Tage | https://www.instructables.com/id/RFID-Tag-Reading-and-Writing-TfCD-Project/ <br> |
+| <ul><li>Implementierung des Frontend-Teils</li></ul> | 53 Tage | |
