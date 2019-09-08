@@ -25,3 +25,9 @@ Das Problem ist, dass wir für eine Reihe aus Gemälden einen ähnlichen Screen 
 Unsere Idee ist, dass der Nutzer bei einem Museumsbesuch sein Handy in der Hosentasche lassen kann und mit diesem nur über Kopfhörer verbunden ist. Sobald der Nutzer nun ein externes Gerät oder einen Chip vor ein Gemälde hält, so öffnet sich im Internetbrowser eine Seite und eine Audiodatei beginnt zu spielen. Der Nutzer soll hierbei keine Anwendung extra installieren müssen, sondern lediglich die Website des Cranach Archivs aufrufen müssen.
 
 > Unsere Idee ist dieses Konzept mit NFC umzusetzen, bei der der Nutzer einen NFC-Tag vom Museum erhält und mit diesen vor ein Gemälde halten kann, an welchen Microcontroller mit NFC-Lesegeräten installiert sind.
+
+### MQTT als Protokoll zur Umsetzung des Publish-Subscribe Paradigmas
+
+Message Queuing Telemetry Transport (MQTT) ist ein leichtgewichtiges offenes Nachrichtenprotokoll, welches Machine-to-Machine-Kommunikation ermöglicht. Es wurde entwickelt, um Nachrichten effizient zu transportieren und dabei ressourcensparend zu sein, weshalb es sich sehr gut für den IOT-Bereich eignet.
+
+> Wir haben uns für dieses Protokoll entschieden, da es für uns das geeignetste Protokoll zu sein scheint, um unseren Use Case zu erfüllen. In unserem System werden lediglich minimale Informationen ausgetauscht und das auch nur, wenn eine Veränderung eintritt (User hält NFC Tag an das Gemälde). Daher eignet sich zunächst einmal das Publish-Subscribe Paradigma für die Datenübertragung sehr gut. MQTT wurde extra für dieses Paradigma entwickelt und ermöglicht durch seine TLS-Erweiterung eine sichere Übertragung.
