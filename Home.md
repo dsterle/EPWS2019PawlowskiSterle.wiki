@@ -2,7 +2,7 @@
 
 ### Voraussetzungen, um das Projekt lokal aufzusetzen
 
-> ein Microcontroller mit NFC-Reader <br> ein Smartphone <br> ein NFC-Tag des Lucas Cranach Museums <br> ein MQTT-Broker
+> ein Microcontroller mit NFC-Reader <br> ein Smartphone <br> ein NFC-Tag des Lucas Cranach Museums <br> ein MQTT-Broker (aktuell wird im Code der des moxd labs verwendet)
 
 ### Projekt lokal aufsetzen
 
