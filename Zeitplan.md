@@ -1,5 +1,6 @@
 | Thema | Zeitaufwand | Links |
 |:-----|:-----|:-----|
+| <ul><li>Entwicklung eines Konzepts</li></ul> | 8 Tage | https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept|
 | <ul><li>Recherche über die API Webbluetooth von Google</li><li>Erste Implementierungsversuche um sich aus dem Browser mit einem Bluetooth Device zu verbinden</li></ul> | 2 Tage | https://webbluetoothcg.github.io/web-bluetooth/ |
 | <ul><li>Recherche über die API Web NFC von der Web NFC Community Group</li></ul> | 1 Tag | https://w3c.github.io/web-nfc/ |
 | <ul><li>Erstellen der einzelnen Screens für unser Frontend im Webbrowser</li></ul> | 2 Tage | https://www.figma.com/file/FNNS1oMtWXAHqQP4qxJbVq/Cranach-erweiterte-Interaktion?node-id=0%3A1 |
