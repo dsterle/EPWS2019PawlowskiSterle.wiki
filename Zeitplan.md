@@ -2,7 +2,7 @@
 |:-----|:-----|:-----|
 | <ul><li>Recherche über die API Webbluetooth von Google</li><li>Erste Implementierungsversuche um sich aus dem Browser mit einem Bluetooth Device zu verbinden</li></ul> | 2 Tage | https://webbluetoothcg.github.io/web-bluetooth/ |
 | <ul><li>Recherche über die API Web NFC von der Web NFC Community Group</li></ul> | 1 Tag | https://w3c.github.io/web-nfc/ |
-| <ul><li>Entwicklung eines Konzepts</li></ul> | 1 Tag | https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept|
+| <ul><li>Ideenfindung, Entwicklung und Ausarbeitung eines Konzepts</li></ul> | 3 Tage | https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept|
 | <ul><li>Erstellen der einzelnen Screens für unser Frontend im Webbrowser</li></ul> | 2 Tage | https://www.figma.com/file/FNNS1oMtWXAHqQP4qxJbVq/Cranach-erweiterte-Interaktion?node-id=0%3A1 |
 | <ul><li>Recherche über geeignete Library für einen NFC-Reader, um diesen mit dem ESP-32 zu verbinden</li><li> Testcoding </li></ul> | 1 Tag | https://www.instructables.com/id/MFRC522-RFID-Reader-Interfaced-With-NodeMCU/ <br> https://steemit.com/utopian-io/@drencolha/mfrc522-rfid-reader-arduino-library-setup-and-functions-usage-shown-with-an-example-project-tutorial|
 | <ul><li>Recherche über geeignete Pin-verknüpfung zwischen NFC-Reader und ESP-32</li></ul> | 1 Tag (+ Verzögerung durch defekten NFC-Reader) | https://www.instructables.com/id/ESP32-With-RFID-Access-Control/|
