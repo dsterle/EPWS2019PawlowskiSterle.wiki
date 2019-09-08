@@ -1,4 +1,4 @@
-### Willkommen im Wiki des Projekts: Cranach Erweiterte Interaktion!
+## Willkommen im Wiki des Projekts: Cranach Erweiterte Interaktion!
 
 ### Voraussetzungen, um das Projekt lokal aufzusetzen
 
