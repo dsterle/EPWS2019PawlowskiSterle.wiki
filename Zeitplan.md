@@ -5,7 +5,7 @@
 | <ul><li>Entwicklung eines Konzepts</li></ul> | 1 Tag | https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept|
 | <ul><li>Erstellen der einzelnen Screens für unser Frontend im Webbrowser</li></ul> | 2 Tage | https://www.figma.com/file/FNNS1oMtWXAHqQP4qxJbVq/Cranach-erweiterte-Interaktion?node-id=0%3A1 |
 | <ul><li>Recherche über geeignete Library für einen NFC-Reader, um diesen mit dem ESP-32 zu verbinden</li><li> Testcoding </li></ul> | 1 Tag | https://www.instructables.com/id/MFRC522-RFID-Reader-Interfaced-With-NodeMCU/ <br> https://steemit.com/utopian-io/@drencolha/mfrc522-rfid-reader-arduino-library-setup-and-functions-usage-shown-with-an-example-project-tutorial|
-| <ul><li>Recherche über geeignete Pin-verknüpfung zwischen NFC-Reader und ESP-32</li></ul> | 3 Tage | https://www.instructables.com/id/ESP32-With-RFID-Access-Control/|
+| <ul><li>Recherche über geeignete Pin-verknüpfung zwischen NFC-Reader und ESP-32</li></ul> | 1 Tag (+ Verzögerung durch defekten NFC-Reader) | https://www.instructables.com/id/ESP32-With-RFID-Access-Control/|
 | <ul><li>Implementierung des NFC-Teils (reading, writing, checking)</li></ul> | 3 Tage | https://www.instructables.com/id/RFID-Tag-Reading-and-Writing-TfCD-Project/ <br> |
 | <ul><li>Aneignung von Vue js</li></ul> | 5 Tage | https://vuejs.org/v2/guide/ <br> https://www.vuemastery.com/courses/intro-to-vue-js/vue-instance/ |
 | <ul><li>Implementierung des Frontend-Teils</li></ul> | 12 Tage | |
