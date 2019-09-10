@@ -5,4 +5,5 @@
 <li> Responsivität der Website (z.B. Tablet und Desktop) </li>
 <li> Verschiedene Modi für die Website (z.B. Auswahl zwischen automatischem- und manuellem Abspielen der Audios) </li>
 <li> Erstellung eines eigenen MQTT-Brokers </li>
+<li> Kompatibilität für alle Browser (im Moment Probleme bei Google Chrome und Opera)
 </ul>
