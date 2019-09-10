@@ -1,4 +1,4 @@
-### Die folgenden Punkte haben wir aus Zeit- oder anderweitigen Gründen nicht mehr in das Projekt integrieren können:
+## Die folgenden Punkte haben wir aus Zeit- oder anderweitigen Gründen nicht mehr in das Projekt integrieren können:
 
 <ul> 
 <li> Backend der Website (REST-Architektur, Datenbank etc.) </li>
