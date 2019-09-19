@@ -8,4 +8,4 @@ Abgesehen davon, hatten wir Probleme bei der Einbindung des Microcontrollers in 
 ### Projektarbeit
 Durch den intensiven Einsatz von Github in den vergangenen Monaten, konnten wir hervorragend kol­la­bo­ra­tiv arbeiten, ohne uns dafür extra verabreden zu müssen. Wir haben neue Möglichkeiten kennengelernt, die Github bereitstellt und uns bei der gemeinsamen Entwicklung enorm geholfen haben.
 ***
-**Zusammengefasst können wir guten Gewissens sagen, dass wir im Rahmen dieses Projekts enorm viele Dinge gelernt und neue Kompetenzen erworben haben, die uns im weiteren Verlauf unseres Studiums, aber auch im Berufsleben helfen.**
+**Zusammengefasst können wir guten Gewissens sagen, dass wir im Rahmen dieses Projekts viele Dinge gelernt und neue Kompetenzen erworben haben, die uns im weiteren Verlauf unseres Studiums, aber auch im Berufsleben helfen werden.**
