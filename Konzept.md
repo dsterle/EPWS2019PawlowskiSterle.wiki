@@ -13,7 +13,7 @@ Bei seinem Museumsbesuch kann der Nutzer nun zu einem beliebigen Gemälde gehen.
 Jeder NFC-Tag ist mit einer **user_ID** ausgestattet und jedes Gemälde mit einer **painting_ID**.
 Die Nummer die der Nutzer am Anfang in das Frontend der Museums-Website eingibt ist die **user_ID**.
 Sobald ein Nutzer seinen NFC-Tag vor einen Microcontroller hält, liest das jeweilige NFC-Lesegerät die **user_ID** aus
-und published eine Nachricht mit dem topic **user_ID** und dem Inhalt <<painting_ID>>. Die Website, die auf dem Smartphone des Nutzers offen ist subscribed das topic **user_ID**
+und published eine Nachricht mit dem topic **user_ID** und dem Inhalt **painting_ID**. Die Website, die auf dem Smartphone des Nutzers offen ist subscribed das topic **user_ID**
 Nun weiß die Website welche URL sie öffnen muss: 
 
 > /user/<<user_ID>>/painting/<<Painting_ID>>
