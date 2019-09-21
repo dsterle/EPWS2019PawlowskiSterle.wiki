@@ -5,5 +5,6 @@
 * [Styleguide](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Styleguide)
 * [Zeitplan](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Zeitplan)
 * [Entscheidungs-Logbuch](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Entscheidungs-Logbuch)
+* [Browser Kompatibilität](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Broswer-Kompatibilit%C3%A4t)
 * [Offene Punkte](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Offene-Punkte)
 * [Fazit](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Fazit)
