@@ -31,3 +31,7 @@ Unsere Idee ist, dass der Nutzer bei einem Museumsbesuch sein Handy in der Hosen
 Message Queuing Telemetry Transport (MQTT) ist ein leichtgewichtiges offenes Nachrichtenprotokoll, welches Machine-to-Machine-Kommunikation ermöglicht. Es wurde entwickelt, um Nachrichten effizient zu transportieren und dabei ressourcensparend zu sein, weshalb es sich sehr gut für den IOT-Bereich eignet.
 
 > Wir haben uns für dieses Protokoll entschieden, da es für uns das geeignetste Protokoll zu sein scheint, um unseren Use Case zu erfüllen. In unserem System werden lediglich minimale Informationen ausgetauscht und das auch nur, wenn eine Veränderung eintritt (User hält NFC Tag an das Gemälde). Daher eignet sich zunächst einmal das Publish-Subscribe Paradigma für die Datenübertragung sehr gut. MQTT wurde extra für dieses Paradigma entwickelt und ermöglicht durch seine TLS-Erweiterung eine sichere Übertragung. Durch die lose Kopplung zwischen den Kommunikationspartnern kann eine schnelle Datenübertragung ermöglicht werden, auch zwischen mehreren Kommunikationspartnern.
+
+### howler.js als Javascript Framework für Audiomanipulation
+
+> Wir haben uns innerhalb des Kurses "Frontend-Development 1" mit einem Javascript Framework names howler.js beschäftigt, mit welchem man Audiodateien abspielen und manipulieren kann. Wir benutzen dies ebenfalls in unserem Projekt um die Audios über die Gemäldeinformationen abspielen zu können.
