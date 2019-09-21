@@ -6,3 +6,6 @@
 | Opera | |
 
 Safari konnten wir leider nicht mit in die Liste aufnehmen, da wir keine Apple-Geräte besitzen auf denen wir unser System hätten debuggen können.
+
+Wir haben es leider nicht geschafft diese Punkte zu debuggen, da wir uns ebenfalls noch mit dem Themenbereich 'Deployment von Vue-Anwendungen' beschäftigen wollten und somit eine Github Page für unser System angelegt haben:
+https://dsterle.github.io/cranach_erweiterte_interaktion/
