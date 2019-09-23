@@ -10,7 +10,7 @@
 | <ul><li>Aneignung von Vue js</li></ul> | 5 Tage | https://vuejs.org/v2/guide/ <br> https://www.vuemastery.com/courses/intro-to-vue-js/vue-instance/ |
 | <ul><li>Implementierung des Frontend-Teils</li></ul> | 10 Tage | |
 | <ul><li>Recherche über Möglichkeit auf Buttons von Kopfhörern zu reagieren</li></ul> | 2 Tage | https://github.com/gnaudio/jabra-browser-integration <br> https://stackoverflow.com/questions/53467169/bluetooth-headphones-button-event-detection-in-javascript <br> https://developer.mozilla.org/en-US/docs/Archive/B2G_OS/API/Audio_Channels_API/Using_the_AudioChannels_API|
-| <ul><li>Deployment der Frontend-Website auf Github Pages</li></ul> | 2 Tage | |
+| <ul><li>Deployment der Frontend-Website auf Github Pages</li></ul> | 2 Tage | https://medium.com/@Roli_Dori/deploy-vue-cli-3-project-to-github-pages-ebeda0705fbd <br> https://cli.vuejs.org/guide/deployment.html |
 | <ul><li>Bug Fixing</li></ul> | 3 Tage | |
 
 Die angegebenen Tage Zeitaufwand sind eine Schätzung und dienen lediglich zur Übersicht.
