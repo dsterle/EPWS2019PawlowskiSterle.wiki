@@ -1,7 +1,7 @@
 | Browser | Noch zu implementieren |
 |:---|:---|
 | Google Chrome | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
-| Mozilla Firefox | <ul><li>verbindet sich nicht mit dem MQTT-Broker</li></ul> |
+| Mozilla Firefox | <ul><li>:heavy_exclamation_mark: verbindet sich nicht mit dem MQTT-Broker</li></ul> |
 | Microsoft Edge | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
 | Opera | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
 | Safari | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
