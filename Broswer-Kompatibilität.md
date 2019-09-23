@@ -2,10 +2,10 @@
 
 | Browser | Noch zu implementieren |
 |:---|:---|
-| Google Chrome | <ul><li>Audiodateien werden nicht automatsich abgespielt</li></ul> |
+| Google Chrome | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
 | Mozilla Firefox | |
 | Microsoft Edge | |
-| Opera | <ul><li>Audiodateien werden nicht automatsich abgespielt</li></ul> |
+| Opera | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
 
 ## Deployment auf Github Pages
 
