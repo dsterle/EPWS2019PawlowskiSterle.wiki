@@ -1,5 +1,3 @@
-Browserkompatibilität
-
 | Browser | Noch zu implementieren |
 |:---|:---|
 | Google Chrome | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
