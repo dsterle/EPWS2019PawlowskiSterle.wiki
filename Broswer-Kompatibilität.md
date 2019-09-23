@@ -1,21 +1,12 @@
-## Lokales Projekt
+Browserkompatibilität
 
 | Browser | Noch zu implementieren |
 |:---|:---|
 | Google Chrome | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
-| Mozilla Firefox | |
-| Microsoft Edge | |
+| Mozilla Firefox | <ul><li>verbindet sich nicht mit dem MQTT-Broker</li></ul> |
+| Microsoft Edge | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
 | Opera | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
 | Safari | <ul><li>Audiodateien werden in seltenen Fällen nicht automatsich abgespielt</li></ul> |
-
-## Deployment auf Github Pages
-
-| Browser | Noch zu implementieren |
-|:---|:---|
-| Google Chrome | |
-| Mozilla Firefox | <ul><li>verbindet sich nicht mit dem MQTT-Broker</li></ul>|
-| Microsoft Edge | |
-| Opera | |
 
 ---
 
