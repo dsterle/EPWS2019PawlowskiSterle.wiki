@@ -1,5 +1,5 @@
 Willkommen zu unserem Projekt Cranach Erweiterte Interaktion!
-Dieses Projekt findet im Rahmen des Kurses "Web-Development" an der TH-Köln im Studiengang Medieninformatik statt.
+Dieses Projekt fand seinen Ursprung im Rahmen des Kurses "Web-Development" im Sommersemester 2019 an der TH-Köln im Studiengang Medieninformatik. Aktuell wird es in dem Modul "Entwicklungsprojekt" im Wintersemester 2019/2020 weiterentwickelt.
 
 ---
 
