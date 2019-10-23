@@ -4,7 +4,7 @@
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
 * [URLs](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/URLs)
 * [Styleguide](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Styleguide)
-* [Zeitplan: WD](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Zeitplan)
+* [Zeitplan: WD](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zeitplan:-WD)
 * [Entscheidungs-Logbuch: WD](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Entscheidungs-Logbuch)
 * [Zeitplan: EP]()
 * [Entscheidungs-Logbuch: EP]()
