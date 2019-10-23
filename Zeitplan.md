@@ -1,3 +1,5 @@
+Der folgende Zeitplan entstand in dem Modul "Webdevelopment"
+
 | Thema | Zeitaufwand | Links |
 |:-----|:-----|:-----|
 | <ul><li>Recherche über die API Webbluetooth von Google</li><li>Erste Implementierungsversuche um sich aus dem Browser mit einem Bluetooth Device zu verbinden</li></ul> | 2 Tage | https://webbluetoothcg.github.io/web-bluetooth/ |
