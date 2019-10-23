@@ -6,7 +6,7 @@
 * [Styleguide](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Styleguide)
 * [Zeitplan: WD](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zeitplan:-WD)
 * [Entscheidungs-Logbuch: WD](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Entscheidungs-Logbuch:-WD)
-* [Zeitplan: EP]()
+* [Zeitplan: EP](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zeitplan:-EP)
 * [Entscheidungs-Logbuch: EP]()
 * [Browser Kompatibilität](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Broswer-Kompatibilit%C3%A4t)
 * [Offene Punkte](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Offene-Punkte)
