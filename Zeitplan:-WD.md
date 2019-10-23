@@ -1,5 +1,6 @@
-Der folgende Zeitplan betrifft das Modul "Webdevelopment"
+Der folgende Zeitplan betrifft das Modul "Webdevelopment" aus dem Sommersemester 2019
 
+---
 | Thema | Zeitaufwand | Links |
 |:-----|:-----|:-----|
 | <ul><li>Recherche über die API Webbluetooth von Google</li><li>Erste Implementierungsversuche um sich aus dem Browser mit einem Bluetooth Device zu verbinden</li></ul> | 2 Tage | https://webbluetoothcg.github.io/web-bluetooth/ |
