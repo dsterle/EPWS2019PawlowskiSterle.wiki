@@ -1,1 +1,1 @@
-lol
+![Domänenmodell](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Dom%C3%A4nenmodell.png)
