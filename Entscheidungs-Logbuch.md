@@ -1,3 +1,5 @@
+Das folgende Logbuch beinhaltet Entscheidungen, die im Rahmen des Moduls "Webdevelopment" entstanden sind.
+
 ### QR-Code
 
 Der Nutzer soll Informationen über ein Gemälde auf seinem Smartphone angezeigt bekommen. Unsere Idee ist ein QR-Code neben den Gemälden, der eine URL spezifiziert. Sobald man diesen scannt wird auf dem Smartphone die URL geöffnet.
