@@ -1,4 +1,4 @@
-Der folgende Zeitplan entstand in dem Modul "Webdevelopment"
+Der folgende Zeitplan betrifft das Modul "Webdevelopment"
 
 | Thema | Zeitaufwand | Links |
 |:-----|:-----|:-----|
