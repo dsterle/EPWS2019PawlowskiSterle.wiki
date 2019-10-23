@@ -13,13 +13,13 @@ Der folgende Zeitplan betrifft das Modul "Entwicklungsprojekt" aus dem Wintersem
 
 | Thema | Aufwand |
 |:---|:---|
-| Ideenfindung | 0.5 Tag |
+| Ideenfindung | 1 Tag |
 
 ### Kalenderwoche 43
 
 | Thema | Aufwand |
 |:---|:---|
-| Ideenfindung | 0.5 Tag |
+| Ideenfindung | 1 Tag |
 
 > Wir haben uns dazu entschieden das Projekt des Sommersemesters 2019 aus dem Vertiefungsmodul "Webdevelopment" weiterzuentwickeln. Der Fokus soll darauf gelegt werden ein möglichst marktreifes System zu entwickeln.
 
