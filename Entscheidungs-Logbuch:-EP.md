@@ -1,1 +1,1 @@
-Entsch
+Das folgende Logbuch beinhaltet Entscheidungen, die im Rahmen des Moduls "Entwicklungsprojekt" entstanden sind.
