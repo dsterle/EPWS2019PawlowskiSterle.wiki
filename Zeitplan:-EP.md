@@ -2,9 +2,6 @@ Der folgende Zeitplan betrifft das Modul "Entwicklungsprojekt" aus dem Wintersem
 
 ---
 
-
-### Kalenderwoche 41
-
 | Kalenderwoche | Thema | Aufwand | Entscheidungen |
 |:---|:---|:---|:---|
 | 41 | Ideen sammeln | 1 Tag | |
