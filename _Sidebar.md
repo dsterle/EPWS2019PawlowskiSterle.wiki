@@ -3,7 +3,7 @@
 * [Zielsetzung und Vorgehen](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zielsetzung-und-Vorgehen)
 * [Domänenmodell](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Dom%C3%A4nenmodell)
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
-* [URLs](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/URLs)
 * [Styleguide](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Styleguide)
+* [URLs](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/URLs)
 * [Zeitplan: EP](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zeitplan:-EP)
 * [Browser Kompatibilität](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Broswer-Kompatibilit%C3%A4t)
