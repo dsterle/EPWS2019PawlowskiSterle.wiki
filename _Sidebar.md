@@ -6,5 +6,5 @@
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
 * [Styleguide](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Styleguide)
 * [URLs](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/URLs)
-* [Projektdokumentation](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zeitplan:-EP)
+* [Projektdokumentation](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Projektdokumentation)
 * [Browser Kompatibilität](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Broswer-Kompatibilit%C3%A4t)
