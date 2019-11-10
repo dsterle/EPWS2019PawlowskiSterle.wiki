@@ -2,6 +2,7 @@
 * [Worum geht es?](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Worum-geht-es%3F)
 * [Zielsetzung und Vorgehen](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zielsetzung-und-Vorgehen)
 * [Domänenmodell](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Dom%C3%A4nenmodell)
+* [Stakeholder](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Stakeholder)
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
 * [Styleguide](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Styleguide)
 * [URLs](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/URLs)
