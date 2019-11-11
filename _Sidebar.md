@@ -1,10 +1,10 @@
 * [Home](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki)
 * [Worum geht es?](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Worum-geht-es%3F)
 * [Zielsetzung und Vorgehen](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zielsetzung-und-Vorgehen)
+* [Projektdokumentation](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Projektdokumentation)
 
 Modellierung
 
-* [Projektdokumentation](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Projektdokumentation)
 * [Domänenmodell](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Dom%C3%A4nenmodell)
 * [Stakeholder](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Stakeholder)
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
