@@ -1,7 +1,3 @@
-Der folgende Zeitplan betrifft das Modul "Entwicklungsprojekt" aus dem Wintersemester 2019/2020
-
----
-
 | Kalenderwoche | Thema | Aufwand | Entscheidungen |
 |:---|:---|:---|:---|
 | 41 | Ideen sammeln | 1 Tag |
