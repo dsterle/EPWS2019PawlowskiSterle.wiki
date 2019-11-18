@@ -1,4 +1,4 @@
-## MCI als Nebenperspektive 
+# MCI als Nebenperspektive 
 
 
 Der Schwerpunkt Mensch-Computer Interaktion wurde als Nebenperspektive ausgewählt, um das bereits vorhandene Projekt aus dem Vertiefungsmodul Web Development des Sommersemesters 2019 weiterzuentwickeln und in Bezug auf User Experience und der Usability zu verbessern. In dem Projekt ging es darum Besucher eines Museums bei ihrem Rundgang mit zusätzlichen Informationen zu unterstützen, ohne dass diese ständig auf ihr Smartphone schauen müssen.  
