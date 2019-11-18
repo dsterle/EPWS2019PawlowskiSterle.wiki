@@ -8,4 +8,4 @@ Dieses Projekt fand seinen Ursprung im Rahmen des Kurses "Web-Development" im So
 
 ## Link zur Web Anwendung 
 
-https://dsterle.github.io/cranach_erweiterte_interaktion/
+https://dsterle.github.io/EPWS2019PawlowskiSterle/
