@@ -1,4 +1,4 @@
-## inGuide
+# inGuide
 
 Willkommen zu unserem Projekt inGuide! (interactive guide)
 
