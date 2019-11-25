@@ -1,7 +1,7 @@
-| Aufgabe / Issue | Fertig bis Kalenderwoche | Geschätzter Aufwand | Verantwortlicher |
-|:---|:---|:---|:---|
-| Alternative Ansichten<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/39 | 46 | 2 Tage | HP |
-| Dark Theme<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/48 | 47 | 2 Tage | HP |
+| Aufgabe / Issue | Fertig bis Kalenderwoche | Geschätzter Aufwand | Verantwortlicher | Status |
+|:---|:---|:---|:---|:---|
+| Alternative Ansichten<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/39 | 46 | 2 Tage | HP |  :heavy_check_mark: |
+| Dark Theme<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/48 | 47 | 2 Tage | HP | :wrench: |
 | Database<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/35 | 49 | 5 Tage | HP/DS |
 | Benutzer-Evaluation des bisherigen Systems<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/46 | 49 | 5 Tage | HP/DS |
 | Experten-Evaluation<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/47 | 49 | 2 Tage | DS |
