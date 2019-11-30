@@ -5,7 +5,7 @@
 | Database<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/35 | 49 | 5 Tage | HP/DS |
 | Benutzer-Evaluatio<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/46 | 49 | 5 Tage | HP/DS |
 | Experten-Evaluation<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/47 | 49 | 2 Tage | DS |
-| 2. Audit | 51 | / | Unser Ziel für den zweiten Audit ist es, sowohl die expertengesteuerte, als auch die benutzergesteuerte Evaluation durchgeführt und ausgewertet zu haben, um so genau zu wissen, welche Designziele im Frontend neu umgesetzt werden müssen bzw. welche wir verbessern müssen. Des Weiteren wollen wir eine Instanz im Backend eingebunden haben, die uns die Daten über Gemälde und die Audiodateien in Echtzeit liefern (Datenbank oder Audiostreaming API) |
+| 2. Audit<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/51 | 51 | / | / |
 | Firefox-Bugfixing<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/45 | 51 | 3 Tage | HP/DS |
 | PWA<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/33 | 51 | 1 Tag | HP |
 | Verschiedene Modi<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/40<br>Hängt von Evaluation ab | 52 | 2 Tage | HP/DS |
