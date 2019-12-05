@@ -3,7 +3,7 @@
 | Alternative Ansichten<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/39 | 46 | 2 Tage | HP |  :heavy_check_mark: |
 | Dark Theme<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/48 | 47 | 2 Tage | HP | :wrench: |
 | Database<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/35 | 49 | 5 Tage | HP/DS | :wrench: |
-| Benutzer-Evaluatio<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/46 | 49 | 5 Tage | HP/DS | :wrench: |
+| Benutzer-Evaluation<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/46 | 49 | 5 Tage | HP/DS | :wrench: |
 | Experten-Evaluation<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/47 | 49 | 2 Tage | DS | :wrench: |
 | Analyse des bestehenden Systems<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Anaylse-des-bestehenden-Systems | 49 | 1 Tag | HP/DS |
 | **2. Audit**<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/51 | 51 | / | / |
