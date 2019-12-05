@@ -17,7 +17,7 @@ Modellierung
 
 Nebenperspektive
 
-* [Mensch-Computer-Interaktion als Grundlage](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Mensch-Computer-Interaktion-als-Grundlage)
+* [Warum Mensch-Computer Interaktion?](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Mensch-Computer-Interaktion-als-Grundlage)
 
 UI-Design
 
