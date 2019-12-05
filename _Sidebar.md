@@ -3,7 +3,6 @@ Intro
 * [Home](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki)
 * [Worum geht es?](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Worum-geht-es%3F)
 * [Zielsetzung und Vorgehen](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Zielsetzung-und-Vorgehen)
-* [Mensch-Computer-Interaktion als Grundlage](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Mensch-Computer-Interaktion-als-Grundlage)
 
 Projektfortschritt
 
@@ -15,6 +14,10 @@ Modellierung
 * [Domänenmodell](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Dom%C3%A4nenmodell)
 * [Stakeholder](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Stakeholder)
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
+
+Nebenperspektive
+
+* [Mensch-Computer-Interaktion als Grundlage](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Mensch-Computer-Interaktion-als-Grundlage)
 
 UI-Design
 
