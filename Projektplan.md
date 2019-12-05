@@ -6,7 +6,7 @@
 | Benutzer-Evaluatio<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/46 | 49 | 5 Tage | HP/DS | :wrench: |
 | Experten-Evaluation<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/47 | 49 | 2 Tage | DS | :wrench: |
 | Analyse des bestehenden Systems<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Anaylse-des-bestehenden-Systems | 49 | 1 Tag | HP/DS |
-| 2. Audit<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/51 | 51 | / | / |
+| **2. Audit**<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/51 | 51 | / | / |
 | Firefox-Bugfixing<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/45 | 51 | 3 Tage | HP/DS |
 | PWA<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/33 | 51 | 1 Tag | HP |
 | Verschiedene Modi<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/40<br>Hängt von Evaluation ab | 52 | 2 Tage | HP/DS |
