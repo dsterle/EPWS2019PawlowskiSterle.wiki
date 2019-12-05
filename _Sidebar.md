@@ -15,6 +15,7 @@ Modellierung
 * [Stakeholder](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Stakeholder)
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
 * [Analyse des bestehenden Systems](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Anaylse-des-bestehenden-Systems)
+* [Konkurrenzanalyse](https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/43)
 
 Nebenperspektive
 
