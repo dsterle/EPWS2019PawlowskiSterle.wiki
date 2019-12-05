@@ -14,6 +14,7 @@ Modellierung
 * [Domänenmodell](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Dom%C3%A4nenmodell)
 * [Stakeholder](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Stakeholder)
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
+* [Analyse des bestehenden Systems]()
 
 Nebenperspektive
 
