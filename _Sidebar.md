@@ -17,9 +17,11 @@ Modellierung
 * [Analyse des bestehenden Systems](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Anaylse-des-bestehenden-Systems)
 * [Konkurrenzanalyse](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Konkurrenzanaylse)
 
-Nebenperspektive
+Nebenperspektive / Evaluation
 
 * [Warum Mensch-Computer Interaktion?](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Warum-Mensch-Computer-Interaktion%3F)
+* [Evaluationstechnik](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Evaluationstechnik)
+* [Evaluationsergebnisse](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Evaluationsergebnisse)
 
 UI-Design
 
