@@ -1,2 +1,2 @@
-# Ergebnisse der Fragebögen
-# Ergebnisse der cognitive walkthroughs
+## Ergebnisse der Fragebögen
+## Ergebnisse der cognitive walkthroughs
