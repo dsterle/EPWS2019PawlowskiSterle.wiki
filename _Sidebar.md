@@ -17,6 +17,10 @@ Modellierung
 * [Analyse des bestehenden Systems](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Anaylse-des-bestehenden-Systems)
 * [Konkurrenzanalyse](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Konkurrenzanaylse)
 
+Backend
+
+* [Einbindung eines Backend](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Einbindung-eines-Backend)
+
 Nebenperspektive / Evaluation
 
 * [Warum Mensch-Computer Interaktion?](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Warum-Mensch-Computer-Interaktion%3F)
