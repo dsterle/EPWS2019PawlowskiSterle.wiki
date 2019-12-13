@@ -20,6 +20,7 @@ Modellierung
 Backend
 
 * [Einbindung eines Backend](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Einbindung-eines-Backend)
+* [Anforderungen](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Anforderungen)
 
 Nebenperspektive / Evaluation
 
