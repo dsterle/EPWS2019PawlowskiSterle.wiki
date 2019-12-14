@@ -1,2 +1,22 @@
 ## Ergebnisse der Fragebögen
+
+![Aufgabenangemessenheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Aufgabenangemessenheit.png)
+
+<br> 
+### Analyse:
+<ul>
+<li> Aufgabenangemessenheit gut umgesetzt: 170/195 Punkte erreicht (ausgeschlossen sind 15x "Keine Angabe") </li>
+<li> A4, A9, A11 sollten noch einmal betrachtet werden </li>
+<li> A3, A6, A12, A17: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
+<li> A15 weist hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+<br>
+
+![Selbstbeschreibungsfähigkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Selbstbeschreibungsfähigkeit.png)
+![Steuerbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Steuerbarkeit.png)
+![Erwartungskonformität](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Erwartungskonformität.png)
+![Fehlerrobustheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Fehlerrobustheit.png)
+![Individualisierbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Individualisierbarkeit.png)
+![Erlernbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Erlernbarkeit.png)
+
+
 ## Ergebnisse der cognitive walkthroughs
