@@ -2,6 +2,9 @@
 
 ![Aufgabenangemessenheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Aufgabenangemessenheit.png)
 <br> 
+### Aufgabenangemessenheit - Definition:
+„Ein Dialog ist aufgabenangemessen, wenn er den Benutzer unterstützt, seine Arbeitsaufgabe effektiv und effizient zu erledigen.“ 
+
 ### Analyse:
 <ul>
 <li> Aufgabenangemessenheit gut umgesetzt: 170/195 Punkte erreicht (ausgeschlossen sind 15x "Keine Angabe") </li>
