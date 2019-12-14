@@ -3,7 +3,7 @@
 ![Aufgabenangemessenheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Aufgabenangemessenheit.png)
 ---
 ### Aufgabenangemessenheit - Definition nach ISO 9241:
->„Ein Dialog ist aufgabenangemessen, wenn er den Benutzer unterstützt, seine Arbeitsaufgabe effektiv und effizient zu erledigen.“ 
+>„Ein Dialog ist aufgabenangemessen, wenn er den Benutzer unterstützt, seine Arbeitsaufgabe effektiv und effizient zu erledigen.“
 
 ### Analyse:
 <ul>
@@ -11,6 +11,7 @@
 <li> A3, A4, A9, A11 sollten noch einmal betrachtet werden </li>
 <li> A3, A6, A12, A17: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> A15 weist hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+</ul>
 <br>
 
 ![Selbstbeschreibungsfähigkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Selbstbeschreibungsfähigkeit.png)
@@ -24,6 +25,7 @@
 <li> S2, S5, S7, S9, S10, S12 sollten noch einmal betrachtet werden </li>
 <li> S3, S10, S11, S13: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> S5, S6, S7, S8, S9, S14 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+</ul>
 <br>
 
 ![Steuerbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Steuerbarkeit.png)
@@ -37,6 +39,7 @@
 <li> Alle Fragen sollten noch einmal betrachtet werden. Besonders sollten dabei T10, T12, T13 berücksichtigt werden </li>
 <li> T2, T15: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> T5, T6, T7, T8, T13 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+</ul>
 <br>
 
 ![Erwartungskonformität](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Erwartungskonformität.png)
@@ -50,6 +53,7 @@
 <li> Keine der Fragen müssen noch einmal in Betracht gezogen werden</li>
 <li> E1, E2, E3, E5, E6: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> E4, E7 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+</ul>
 <br>
 
 ![Fehlerrobustheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Fehlerrobustheit.png)
@@ -64,6 +68,7 @@
 <li> F1, F2, F10, F12, F13, F15 sollten noch einmal betrachtet werden</li>
 <li> F9: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> Alle Fragen außer F9 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+</ul>
 <br>
 
 
