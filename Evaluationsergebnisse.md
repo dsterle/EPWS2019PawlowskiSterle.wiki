@@ -64,7 +64,7 @@
 ### Analyse:
 > Zunächst sei einmal gesagt, dass viele Kriterien der Fehlerrobustheit auf unser System nicht anwendbar sind und deswegen das Ergebnis der Evaluation, hier ein außergewöhnliches Ausmaß annimmt
 <ul>
-<li> Fehlerrobustheit relativ gut umgesetzt: 81/112 Punkte (72%) erreicht (ausgeschlossen sind 99x "Keine Angabe") <ul><li>Aufgrund der hohen Angaben von "Keine Angabe" hilft uns die Auswertung dieses Designprinzips bei der Weiterentwicklung des Systems nur im geringen Maße</li><ul>
+<li> Fehlerrobustheit relativ gut umgesetzt: 81/112 Punkte (72%) erreicht (ausgeschlossen sind 99x "Keine Angabe") <ul><li>Aufgrund der hohen Angaben von "Keine Angabe" hilft uns die Auswertung dieses Designprinzips bei der Weiterentwicklung des Systems nur im geringen Maße</li></ul>
 <li> F1, F2, F10, F12, F13, F15 sollten noch einmal betrachtet werden</li>
 <li> F9: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> Alle Fragen außer F9 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
