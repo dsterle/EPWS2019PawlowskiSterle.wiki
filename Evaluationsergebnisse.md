@@ -7,13 +7,25 @@
 
 ### Analyse:
 <ul>
-<li> Aufgabenangemessenheit gut umgesetzt: 170/195 Punkte erreicht (ausgeschlossen sind 15x "Keine Angabe") </li>
+<li> Aufgabenangemessenheit gut umgesetzt: 170/195 Punkte (87%) erreicht (ausgeschlossen sind 15x "Keine Angabe") </li>
 <li> A3, A4, A9, A11 sollten noch einmal betrachtet werden </li>
 <li> A3, A6, A12, A17: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> A15 weist hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
 <br>
 
 ![Selbstbeschreibungsfähigkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Selbstbeschreibungsfähigkeit.png)
+---
+### Selbstbeschreibungsfähigkeit- Definition nach ISO 9241:
+>„Ein Dialog ist selbstbeschreibungsfähig, wenn jeder einzelne Dialogschritt durch Rückmeldung des Dialogsystems unmittelbar verständlich ist oder dem Benutzer auf Anfrage erklärt wird.“
+
+### Analyse:
+<ul>
+<li> Selbstbeschreibungsfähigkeit gut umgesetzt: 99,5/131 Punkte (76%) erreicht (ausgeschlossen sind 37x "Keine Angabe") </li>
+<li> S2, S5, S7, S9, S10, S12 sollten noch einmal betrachtet werden </li>
+<li> S3, S10, S11, S13: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
+<li> S5, S6, S7, S8, S9, S14 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+<br>
+
 ![Steuerbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Steuerbarkeit.png)
 ![Erwartungskonformität](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Erwartungskonformität.png)
 ![Fehlerrobustheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Fehlerrobustheit.png)
