@@ -1,7 +1,6 @@
 ## Ergebnisse der Fragebögen
 
 ![Aufgabenangemessenheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Aufgabenangemessenheit.png)
-
 <br> 
 ### Analyse:
 <ul>
