@@ -5,3 +5,16 @@ Da dieses System in der Lage sein soll Informationen über gewünschte Gemälde 
 Des Weiteren muss das System im Hintergrund verwalten, welche NFC-Chips ausgeliehen wurden und welche noch zur Verfügung stehen.
 
 Alleine diese zwei Gründe sprechen eindeutig dafür, dass dieses System über eine reine Frontend Anwendung hinausgeht und ein Backend entwickelt werden muss. Welche Anforderungen an dieses gestellt werden, wird im nächsten Kapitel dargestellt.
+
+# Anforderungen an das Backend
+
+| ID | Anforderungen |
+|:---|:---|
+| 1 | Das System muss fähig sein Texte und Audiodateien über Gemälde persistent zu speichern und dem Benutzer auf Wunsch zur Verfügung zu stellen. |
+| 2 | Das System muss fähig sein die Information, ob ein NFC-Chip ausgeliehen ist oder nicht, zu verwalten. |
+| 3 | Das System muss fähig sein einem Nutzer anhand seinen NFC-Chips eine eindeutige Kennung für die MQTT-Verbindung bereitzustellen |
+| 4 | Das System muss dem Rezeptionisten die Möglichkeit bieten, bei der Rückgabe eines NFC-Chips den Status, ob dieser ausgeliehen wurde, zu verändern. |
+| 5 | Das System muss fähig sein die Gemälde, die sich ein Nutzer angeschaut hat zu speichern und diesem auf Wunsch bereitzustellen |
+
+# Erster Modellierungsansatz
+
