@@ -5,7 +5,7 @@
 ### Analyse:
 <ul>
 <li> Aufgabenangemessenheit gut umgesetzt: 170/195 Punkte erreicht (ausgeschlossen sind 15x "Keine Angabe") </li>
-<li> A4, A9, A11 sollten noch einmal betrachtet werden </li>
+<li> A3, A4, A9, A11 sollten noch einmal betrachtet werden </li>
 <li> A3, A6, A12, A17: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> A15 weist hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
 <br>
