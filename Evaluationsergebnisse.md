@@ -20,7 +20,7 @@
 
 ### Analyse:
 <ul>
-<li> Selbstbeschreibungsfähigkeit gut umgesetzt: 99,5/131 Punkte (76%) erreicht (ausgeschlossen sind 37x "Keine Angabe") </li>
+<li> Selbstbeschreibungsfähigkeit relativ gut umgesetzt: 99,5/131 Punkte (76%) erreicht (ausgeschlossen sind 37x "Keine Angabe") </li>
 <li> S2, S5, S7, S9, S10, S12 sollten noch einmal betrachtet werden </li>
 <li> S3, S10, S11, S13: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> S5, S6, S7, S8, S9, S14 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
@@ -28,19 +28,45 @@
 
 ![Steuerbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Steuerbarkeit.png)
 ---
-### Steuerbarkeit- Definition nach ISO 9241:
+### Steuerbarkeit - Definition nach ISO 9241:
 >„Ein Dialog ist steuerbar, wenn der Benutzer in der Lage ist, den Dialogablauf zu starten sowie seine Richtung und Geschwindigkeit zu beeinflussen, bis das Ziel erreicht ist.“ 
 
 ### Analyse:
 <ul>
-<li> Steuerbarkeit gut umgesetzt: 100,75/129 Punkte (76%) erreicht (ausgeschlossen sind 25x "Keine Angabe") </li>
+<li> Steuerbarkeit relativ gut umgesetzt: 100,75/129 Punkte (78%) erreicht (ausgeschlossen sind 25x "Keine Angabe") </li>
 <li> Alle Fragen sollten noch einmal betrachtet werden. Besonders sollten dabei T10, T12, T13 berücksichtigt werden </li>
 <li> T2, T15: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
 <li> T5, T6, T7, T8, T13 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
 <br>
 
 ![Erwartungskonformität](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Erwartungskonformität.png)
+---
+### Erwartungskonformität - Definition nach ISO 9241:
+> „Ein Dialog ist erwartungskonform, wenn er konsistent ist und den Merkmalen des Benutzers entspricht, z.B. den Kenntnissen aus dem Arbeitsgebiet, der Ausbildung und der Erfahrung des Benutzers sowie den allgemein anerkannten Konventionen.“
+
+### Analyse:
+<ul>
+<li> Erwartungskonformität sehr gut umgesetzt: 90,75/97 Punkte (94%) erreicht (ausgeschlossen sind 15x "Keine Angabe") </li>
+<li> Keine der Fragen müssen noch einmal in Betracht gezogen werden</li>
+<li> E1, E2, E3, E5, E6: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
+<li> E4, E7 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+<br>
+
 ![Fehlerrobustheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Fehlerrobustheit.png)
+---
+### Fehlerrobustheit/-toleranz - Definition nach ISO 9241:
+> „Ein Dialog ist fehlertolerant, wenn das beabsichtigte Arbeitsergebnis trotz erkennbar fehlerhafter Eingaben entweder mit keinem oder mit minimalem Korrekturaufwand durch den Benutzer erreicht werden kann.“ 
+
+### Analyse:
+> Zunächst sei einmal gesagt, dass viele Kriterien der Fehlerrobustheit auf unser System nicht anwendbar sind und deswegen das Ergebnis der Evaluation, hier ein außergewöhnliches Ausmaß annimmt
+<ul>
+<li> Fehlerrobustheit relativ gut umgesetzt: 81/112 Punkte (72%) erreicht (ausgeschlossen sind 99x "Keine Angabe") <ul><li>Aufgrund der hohen Angaben von "Keine Angabe" hilft uns die Auswertung dieses Designprinzips bei der Weiterentwicklung des Systems nur im geringen Maße</li><ul>
+<li> F1, F2, F10, F12, F13, F15 sollten noch einmal betrachtet werden</li>
+<li> F9: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
+<li> Alle Fragen außer F9 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+<br>
+
+
 ![Individualisierbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Individualisierbarkeit.png)
 ![Erlernbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Erlernbarkeit.png)
 
