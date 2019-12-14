@@ -73,7 +73,30 @@
 
 
 ![Individualisierbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Individualisierbarkeit.png)
-![Erlernbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Erlernbarkeit.png)
+---
+### Individualisierbarkeit - Definition nach ISO 9241:
+> „Ein Dialog ist individualisierbar, wenn das Dialogsystem Anpassungen an die Erfordernisse der Arbeitsaufgabe, individuelle Vorlieben des Benutzers und Benutzerfähigkeiten zulässt.“ 
 
+### Analyse:
+<ul>
+<li> Individualisierbarkeit sehr schlecht umgesetzt: 14,75/68 Punkte (22%) erreicht (ausgeschlossen sind 16x "Keine Angabe")
+<li> Alle Fragen sollten noch einmal betrachtet werden</li>
+<li> I1, I4, I7: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
+<li> I8, I11 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+</ul>
+<br>
+
+![Erlernbarkeit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Erlernbarkeit.png)
+---
+### Erlernbarkeit/Lernförderlichkeit - Definition nach ISO 9241:
+>  „Ein Dialog ist lernförderlich, wenn er den Benutzer beim Erlernen des Dialogsystems unterstützt und anleitet.“ 
+
+### Analyse:
+<ul>
+<li> Erlernbarkeit gut umgesetzt: 92,25/109 Punkte (85%) erreicht (ausgeschlossen sind 3x "Keine Angabe")
+<li> L3, L5, L6 sollten noch einmal betrachtet werden</li>
+<li> L3, L6, L8: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
+</ul>
+<br>
 
 ## Ergebnisse der cognitive walkthroughs
