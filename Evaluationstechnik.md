@@ -22,7 +22,7 @@ Die Testpersonen nutzen kurz vor der Ausfüllung des Fragebogens das System und 
 
 ### Auswertung
 
-Die Antworten der Testpersonen werden mit Punkten bewertet, die beste Antwort (je nach Frage, stimmt gar nicht oder stimmt sehr) gibt 1 Punkt, während die schlechteste Antwort 0 Punkte gibt. Antworten zwischen den beiden Möglichkeiten geben 0.25, 0.5 oder 0.75 Punkte. Die Punkte werden dann pro Designprinzip zusammengerechnet. Dabei werden Fragen, bei denen eine Person mit "Keine Angabe" geantwortet hat, nicht berücksichtigt. Dadurch ergibt sich eine Statistik, die Auskunft darüber gitb, in welchem Ausmaß das System das jeweilige Designprinzip umsetzt.
+Die Antworten der Testpersonen werden mit Punkten bewertet, die beste Antwort (je nach Frage, stimmt gar nicht oder stimmt sehr) gibt 1 Punkt, während die schlechteste Antwort 0 Punkte gibt. Antworten zwischen den beiden Möglichkeiten geben 0.25, 0.5 oder 0.75 Punkte. Die Punkte werden dann pro Designprinzip zusammengerechnet. Dabei werden Fragen, bei denen eine Person mit "Keine Angabe" geantwortet hat, nicht berücksichtigt. Dadurch ergibt sich eine Statistik, die Auskunft darüber gibt, in welchem Ausmaß das System das jeweilige Designprinzip umsetzt.
 
 
 ## Cognitive walkthrough
