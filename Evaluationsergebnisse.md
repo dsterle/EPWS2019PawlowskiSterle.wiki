@@ -1,9 +1,9 @@
 ## Ergebnisse der Fragebögen
 
 ![Aufgabenangemessenheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Aufgabenangemessenheit.png)
-<br> 
-### Aufgabenangemessenheit - Definition:
-„Ein Dialog ist aufgabenangemessen, wenn er den Benutzer unterstützt, seine Arbeitsaufgabe effektiv und effizient zu erledigen.“ 
+---
+### Aufgabenangemessenheit - Definition nach ISO 9241:
+>„Ein Dialog ist aufgabenangemessen, wenn er den Benutzer unterstützt, seine Arbeitsaufgabe effektiv und effizient zu erledigen.“ 
 
 ### Analyse:
 <ul>
