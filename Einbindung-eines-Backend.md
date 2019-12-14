@@ -6,7 +6,7 @@ Des Weiteren muss das System im Hintergrund verwalten, welche NFC-Chips ausgelie
 
 Alleine diese zwei Gründe sprechen eindeutig dafür, dass dieses System über eine reine Frontend Anwendung hinausgeht und ein Backend entwickelt werden muss. Welche Anforderungen an dieses gestellt werden, wird im nächsten Kapitel dargestellt.
 
-# Anforderungen an das Backend
+# Anforderungen
 
 | ID | Anforderungen |
 |:---|:---|
@@ -18,3 +18,4 @@ Alleine diese zwei Gründe sprechen eindeutig dafür, dass dieses System über e
 
 # Erster Modellierungsansatz
 
+![Erster Modellierungsansatz](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Backend%20erster%20Modellierungsansatz.png)
