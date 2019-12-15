@@ -12,11 +12,16 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 <li> **Erreichte Punkte bei einer Aussage** </li>
 <ul>
 <li> Mindestens 90% (z.B. 12,75/14 Punkten): Aussage ist durch unser System gut umgesetzt und bedarf keiner besonderen Berücksichtigung </li>
-<li> Alles unter 90%: Aussage sollte betrachtet und analysiert werden + Überlegungen über Wichtigkeit für das System. </li>
+<li> Alles unter 90%: Aussage sollte betrachtet und analysiert werden; Überlegungen über Wichtigkeit für das System </li>
 </ul>
 <li> **Erreichte Punkte bei einem Designprinzip** </li>
 <ul>
-<li> 
+<li> Mindestens 90%: Designprinzip ist sehr gut umgesetzt </li>
+<li> Mindestens 80%: Designprinzip ist gut umgesetzt </li>
+<li> Mindestens 70%: Designprinzip ist relativ gut umgesetzt </li>
+<li> Unter 70%: Designprinzip schlecht umgesetzt; Überlegungen zur Verbesserung des Systems unter Berücksichtigung des Designprinzips (gegebenenfalls) notwendig; Analyse der einzelnen Aussagen zur Bewertung des Designprinzips </li>
+</ul>
+</ul>
 
 
 
