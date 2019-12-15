@@ -89,7 +89,7 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 > „Ein Dialog ist fehlertolerant, wenn das beabsichtigte Arbeitsergebnis trotz erkennbar fehlerhafter Eingaben entweder mit keinem oder mit minimalem Korrekturaufwand durch den Benutzer erreicht werden kann.“ 
 
 ### Analyse:
-> Zunächst sei einmal gesagt, dass viele Kriterien der Fehlerrobustheit auf unser System nicht anwendbar sind und deswegen das Ergebnis der Evaluation, hier ein außergewöhnliches Ausmaß annimmt
+> Zunächst einmal sei gesagt, dass viele Kriterien der Fehlerrobustheit auf unser System nicht anwendbar sind und deswegen das Ergebnis der Evaluation, hier ein außergewöhnliches Ausmaß annimmt
 <ul>
 <li> Fehlerrobustheit relativ gut umgesetzt: 81/112 Punkte (72%) erreicht (ausgeschlossen sind 99x "Keine Angabe") <ul><li>Aufgrund der hohen Angaben von "Keine Angabe" hilft uns die Auswertung dieses Designprinzips bei der Weiterentwicklung des Systems nur im geringen Maße</li></ul>
 <li> F1, F2, F10, F12, F13, F15 sollten noch einmal betrachtet werden</li>
