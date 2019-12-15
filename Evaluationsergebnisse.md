@@ -37,8 +37,8 @@
 <ul>
 <li> Steuerbarkeit relativ gut umgesetzt: 100,75/129 Punkte (78%) erreicht (ausgeschlossen sind 25x "Keine Angabe") </li>
 <li> Alle Fragen sollten noch einmal betrachtet werden. Besonders sollten dabei T10, T12, T13 berücksichtigt werden </li>
-<li> T2, T15: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
-<li> T5, T6, T7, T8, T13 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+<li> T2, T5, T6, T7, T15: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
+<li> T8, T13 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
 </ul>
 <br>
 
