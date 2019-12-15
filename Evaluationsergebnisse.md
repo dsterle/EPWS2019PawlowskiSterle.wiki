@@ -126,4 +126,4 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 </ul>
 <br>
 
-## Ergebnisse der cognitive walkthroughs
+## Ergebnisse der Quality Interviews
