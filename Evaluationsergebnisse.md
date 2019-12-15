@@ -4,12 +4,15 @@
 
 Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehungsweise Analyse der Evaluationsergebnisse relativ schwierig. Trotzdem haben wir die Ergebnisse folgendermaßen interpretiert:<br>
 <ul>
-<li> **"Keine Angabe" als Antwort:**
+<li> **"Keine Angabe" als Antwort auf eine Frage:**
 <ul>
 <li> 1-3 Testpersonen: Ausreißer </li>
 <li> Mehr als 3 Testpersonen: Frage auf unser System nicht anwendbar oder für Testperson unklar </li>
 </ul>
-<li> **Mindestens **
+<li> **Erreichte Punkte bei einer Frage** </li>
+<ul>
+<li> Mindestens 85% (z.B. 12/14): 
+
 
 
 ![Aufgabenangemessenheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Aufgabenangemessenheit.png)
