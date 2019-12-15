@@ -136,4 +136,15 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 <li>Eingeklappte Kategorien (nicht direkt alle ausgeklappt bei Öffnen der Website)</li>
 <li>Audio Slider funktioniert gut und ist angenehm zu verwenden (z.B. von der Größe)</li>
 <li>Layout und Farbgestaltung</li>
-<li></li>
+<li>Position des Play/Pause Buttons --> ideal für Daumen (jedoch von manchen Nutzern nicht direkt gesehen)</li>
+<li>Position des "<--" ("zurück") Buttons</li>
+<li>Selbsterklärende(s) Funktionen / Layout</li>
+<li>Schlichtheit der Start- und Waiting-Seite (Nur das Nötigste)</li>
+<li>Umsetzung der Möglichkeit zur Betrachtung von alternative Ansichten</li>
+<li>Systemnutzung macht mehr Spaß, als einfaches Lesen von Texten (NFC-Chip, Möglichkeit zu Sliden, Accordion-menüs, Audios etc.)</li>
+<li>kurze Wartezeiten / Antwortzeiten (z.B. bei Wechseln der Gemälde)</li>
+<li>Schriftgröße</li>
+<li>Möglichkeit QR-Code zu scannen, anstatt Startseite aufrufen- und Chip-Nummer eingeben zu müssen</li>
+<li>Möglichkeit sich Audio-Aufnahmen mehrmals anhören zu können</li>
+<li>Möglichkeit zur Auswahl der gewünschten Audioaufnahme</li>
+<li>Bezug zwischen virtuellem und realem Interface (Anzeige des Bilds auf der Website, obwohl Gemälde vor einem steht)</li>
