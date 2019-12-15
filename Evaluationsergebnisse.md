@@ -4,7 +4,7 @@
 
 Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehungsweise Analyse der Evaluationsergebnisse relativ schwierig. Trotzdem haben wir die Ergebnisse folgendermaßen interpretiert:<br>
 <ul>
-<li> **"Keine Angabe" als Antwort auf eine Aussage:**
+<li> <b>"Keine Angabe" als Antwort auf eine Aussage:</b>
 <ul>
 <li> 1-3 Testpersonen: Ausreißer </li>
 <li> Mehr als 3 Testpersonen: Frage auf unser System nicht anwendbar oder für Testperson unklar </li>
