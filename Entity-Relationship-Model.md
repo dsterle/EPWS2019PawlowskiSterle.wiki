@@ -1,0 +1,1 @@
+![Entity Relationship Model](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Entity%20Relationship%20Model.png)
