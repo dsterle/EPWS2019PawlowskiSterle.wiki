@@ -127,3 +127,13 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 <br>
 
 ## Ergebnisse der Quality Interviews
+
+### Positive Aussagen über das System:
+<ul>
+<li>Idee des Systems --> Nutzen eines NFC-Chips und eigenem Smartphone + Kopfhörer, anstatt (wie bei viele Museen) Audiogerät + Headset vom Museum</li>
+<ul><li><i>"Besser als herkömmliche Modelle"</i></li></ul>
+<li>Einfach Bedienung</li>
+<li>Eingeklappte Kategorien (nicht direkt alle ausgeklappt bei Öffnen der Website)</li>
+<li>Audio Slider funktioniert gut und ist angenehm zu verwenden (z.B. von der Größe)</li>
+<li>Layout und Farbgestaltung</li>
+<li></li>
