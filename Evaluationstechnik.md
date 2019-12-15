@@ -36,4 +36,4 @@ Die summative Evaluation mithilfe von ISOMetrics ermöglicht uns lediglich eine 
 
 ### Verfahren
 
-Die Testperson führt, nachdem sie den Fragebogen ausgefüllt haben, die zuvor erwähnte Aufgabe erneut durch. Nun soll sie (während der Aufgabendurchführung) erzählen, welche Eigenschaften des Systems besonders gut sind und beibehalten werden sollten, welche Eigenschaften eher negativ auffallen und vor Allem, welche Eigenschaften oder Funktionalitäten fehlen, um die Aufgabe effizient, effektiv und zufriedenstellend zu erledigen. Diese Aussagen werden vom Versuchsleiter dokumentiert.
+Die Testperson führt, nachdem sie den Fragebogen ausgefüllt hat, die zuvor erwähnte Aufgabe erneut durch. Nun soll sie (während der Aufgabendurchführung) erzählen, welche Eigenschaften des Systems besonders gut sind und beibehalten werden sollten, welche Eigenschaften eher negativ auffallen und vor Allem, welche Eigenschaften oder Funktionalitäten fehlen, um die Aufgabe effizient, effektiv und zufriedenstellend zu erledigen. Diese Aussagen werden vom Versuchsleiter dokumentiert.
