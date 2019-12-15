@@ -17,6 +17,7 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 </ul>
 <li> <b>Erreichte Punkte bei einem Designprinzip</b> </li>
 <ul>
+<li> In Abhängigkeit von Verhältnis zur Anzahl der "Keine Angabe" - Antworten (siehe oben)</li>
 <li> Mindestens 90%: Designprinzip ist sehr gut umgesetzt </li>
 <li> Mindestens 80%: Designprinzip ist gut umgesetzt </li>
 <li> Mindestens 70%: Designprinzip ist relativ gut umgesetzt </li>
