@@ -51,8 +51,8 @@
 <ul>
 <li> Erwartungskonformität sehr gut umgesetzt: 90,75/97 Punkte (94%) erreicht (ausgeschlossen sind 15x "Keine Angabe") </li>
 <li> Keine der Fragen müssen noch einmal in Betracht gezogen werden</li>
-<li> E1, E2, E3, E5, E6: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
-<li> E4, E7 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
+<li> E1, E2, E3, E4, E5, E6: wenige "Keine Angabe" - Antworten <ul><li>Vermutlich Ausreißer</li></ul></li>
+<li> E7 weisen hohe Anzahl an "Keine Angabe" - Antworten auf <ul><li> eventuell nicht auf unser System anwendbar oder unklar für Versuchsteilnehmer </li></ul></li>
 </ul>
 <br>
 
