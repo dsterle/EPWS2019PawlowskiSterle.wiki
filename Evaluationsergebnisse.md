@@ -137,7 +137,7 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 <li>Audio Slider funktioniert gut und ist angenehm zu verwenden (z.B. von der Größe)</li>
 <li>Layout und Farbgestaltung</li>
 <li>Position des Play/Pause Buttons --> ideal für Daumen (jedoch von manchen Nutzern nicht direkt gesehen)</li>
-<li>Position des "<--" ("zurück") Buttons</li>
+<li>Position des :arrow_left: ("zurück") Buttons</li>
 <li>Selbsterklärende(s) Funktionen / Layout</li>
 <li>Schlichtheit der Start- und Waiting-Seite (Nur das Nötigste)</li>
 <li>Umsetzung der Möglichkeit zur Betrachtung von alternative Ansichten</li>
