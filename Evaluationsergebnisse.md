@@ -9,12 +9,12 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 <li> 1-3 Testpersonen: Ausreißer </li>
 <li> Mehr als 3 Testpersonen: Frage auf unser System nicht anwendbar oder für Testperson unklar </li>
 </ul>
-<li> **Erreichte Punkte bei einer Aussage** </li>
+<li> <b>Erreichte Punkte bei einer Aussage:</b> </li>
 <ul>
 <li> Mindestens 90% (z.B. 12,75/14 Punkten): Aussage ist durch unser System gut umgesetzt und bedarf keiner besonderen Berücksichtigung </li>
 <li> Alles unter 90%: Aussage sollte betrachtet und analysiert werden; Überlegungen über Wichtigkeit für das System </li>
 </ul>
-<li> **Erreichte Punkte bei einem Designprinzip** </li>
+<li> <b>Erreichte Punkte bei einem Designprinzip</b> </li>
 <ul>
 <li> Mindestens 90%: Designprinzip ist sehr gut umgesetzt </li>
 <li> Mindestens 80%: Designprinzip ist gut umgesetzt </li>
