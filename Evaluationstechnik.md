@@ -32,7 +32,7 @@ Die Antworten der Testpersonen werden mit Punkten bewertet, die beste Antwort (j
 
 ### Warum ein Quality Interview?
 
-Die summative Evaluation mithilfe von ISOMetrics ermöglicht uns lediglich eine Bewertung des aktuellen Stands des Systems auf Basis der Nutzersicht. Jedoch gibt diese Evaluationsmethode keine Auskunft über fehlende Anforderungen an das System. Um also neue Erfordernisse, die aus Nutzersicht wichtig sind, zu identifizieren haben wir uns dazu entschlossen im Anschluss an der Ausfüllung des Fragebogens, ein Quality Interview mit unseren Testpersonen durchzuführen.
+Die summative Evaluation mithilfe von ISOMetrics ermöglicht uns lediglich eine Bewertung des aktuellen Stands des Systems auf Basis der Nutzersicht. Jedoch gibt diese Evaluationsmethode keine Auskunft über fehlende Anforderungen an das System. Um also neue Erfordernisse, die aus Nutzersicht wichtig sind, zu identifizieren, haben wir uns dazu entschlossen im Anschluss an der Ausfüllung des Fragebogens, ein Quality Interview mit unseren Testpersonen durchzuführen.
 
 ### Verfahren
 
