@@ -2,7 +2,7 @@
 
 ### Warum ISOMetrics?
 
-ISOMetrics ist ein Fragebogen zur Evaluation von Software auf Basis der Gestaltungsgrundsätze nach der ISO 9241-110. Die Einhaltung dieser Prinzipien ermöglicht eine hohes Maß an Usability und trägt zu einer positiven User experience bei. Zu den Gestaltungsgrundsätzen zählen folgende:<br><br>
+ISOMetrics ist ein Fragebogen zur Evaluation von Software auf Basis der Gestaltungsgrundsätze nach der ISO 9241-110. Die Einhaltung dieser Prinzipien ermöglicht ein hohes Maß an Usability und trägt zu einer positiven User experience bei. Zu den Gestaltungsgrundsätzen zählen folgende:<br><br>
 
 <ul>
 <li> Aufgabenangemessenheit </li>
