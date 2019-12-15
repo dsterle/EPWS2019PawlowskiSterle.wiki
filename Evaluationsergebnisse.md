@@ -1,5 +1,17 @@
 ## Ergebnisse der Fragebögen
 
+### Wertung / Interpretation der Ergebnisse
+
+Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehungsweise Analyse der Evaluationsergebnisse relativ schwierig. Trotzdem haben wir die Ergebnisse folgendermaßen interpretiert:<br>
+<ul>
+<li> **"Keine Angabe" als Antwort:**
+<ul>
+<li> 1-3 Testpersonen: Ausreißer </li>
+<li> Mehr als 3 Testpersonen: Frage auf unser System nicht anwendbar oder für Testperson unklar </li>
+</ul>
+<li> **Mindestens **
+
+
 ![Aufgabenangemessenheit](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Aufgabenangemessenheit.png)
 ---
 ### Aufgabenangemessenheit - Definition nach ISO 9241:
