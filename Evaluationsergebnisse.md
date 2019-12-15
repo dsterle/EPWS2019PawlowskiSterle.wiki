@@ -12,7 +12,7 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 <li> <b>Erreichte Punkte bei einer Aussage:</b> </li>
 <ul>
 <li> In Abhängigkeit von Verhältnis zur Anzahl der "Keine Angabe" - Antworten </li>
-<li> Mindestens 90%: Aussage ist durch unser System gut umgesetzt und bedarf keiner besonderen Berücksichtigung (nur bei 1-3 Ausreißern, <b> nicht </b> bei mehr als 3 "Keine Angabe" - Antworten) </li>
+<li> Mindestens 90%: Aussage ist durch unser System gut umgesetzt und bedarf keiner besonderen Berücksichtigung </li>
 <li> Alles unter 90% oder mit mehr als 3 "Keine Angabe"-Antworten: Aussage sollte betrachtet und analysiert werden; Überlegungen über Wichtigkeit für das System </li>
 </ul>
 <li> <b>Erreichte Punkte bei einem Designprinzip</b> </li>
