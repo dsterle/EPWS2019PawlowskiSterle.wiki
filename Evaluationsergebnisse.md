@@ -7,7 +7,7 @@ Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehung
 <li> <b>"Keine Angabe" als Antwort auf eine Aussage:</b>
 <ul>
 <li> 1-3 Testpersonen: Ausreißer </li>
-<li> Mehr als 3 Testpersonen: Frage auf unser System nicht anwendbar oder für Testperson unklar </li>
+<li> Mehr als 3 Testpersonen: Aussage auf unser System nicht anwendbar oder für Testperson unklar; Gegebenenfalls genauere Betrachtung der Aussage</li>
 </ul>
 <li> <b>Erreichte Punkte bei einer Aussage:</b> </li>
 <ul>
