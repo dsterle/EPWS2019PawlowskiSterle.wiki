@@ -4,14 +4,19 @@
 
 Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehungsweise Analyse der Evaluationsergebnisse relativ schwierig. Trotzdem haben wir die Ergebnisse folgendermaßen interpretiert:<br>
 <ul>
-<li> **"Keine Angabe" als Antwort auf eine Frage:**
+<li> **"Keine Angabe" als Antwort auf eine Aussage:**
 <ul>
 <li> 1-3 Testpersonen: Ausreißer </li>
 <li> Mehr als 3 Testpersonen: Frage auf unser System nicht anwendbar oder für Testperson unklar </li>
 </ul>
-<li> **Erreichte Punkte bei einer Frage** </li>
+<li> **Erreichte Punkte bei einer Aussage** </li>
 <ul>
-<li> Mindestens 85% (z.B. 12/14): 
+<li> Mindestens 90% (z.B. 12,75/14 Punkten): Aussage ist durch unser System gut umgesetzt und bedarf keiner besonderen Berücksichtigung </li>
+<li> Alles unter 90%: Aussage sollte betrachtet und analysiert werden + Überlegungen über Wichtigkeit für das System. </li>
+</ul>
+<li> **Erreichte Punkte bei einem Designprinzip** </li>
+<ul>
+<li> 
 
 
 
