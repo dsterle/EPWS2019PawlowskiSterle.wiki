@@ -1,6 +1,6 @@
 In dem folgenden Kapitel wollen wir von unserem System einen Schritt zurückgehen und dieses aus einem kritischen Blickwinkel betrachten. Hierbei sollen mögliche Alternativen in der Architektur und der verwendeten Technologien gefunden und mit dem aktuellen System verglichen werden.
 
-> Begründungen wieso wir uns gegen jene Alterantiven etschieden haben, werden in diesem Stil verfasst.
+> Begründungen wieso wir uns gegen jene Alterantiven entschieden haben, werden in diesem Stil verfasst.
 
 # Erinnerung Ziel
 
