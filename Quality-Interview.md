@@ -56,7 +56,7 @@
 <li>Bei Fehlermeldungen, Auskunft über Möglichkeiten zur Fehlerbehebung</li>
 <li>:arrow_left: ("zurück") Button überarbeiten</li>
 <ul>
-<li>Icon ändern, (z.B. zu :negative_squared_cross_mark oder "Zur Startseite":), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen</li>
+<li>Icon ändern, (z.B. zu :negative_squared_cross_mark: oder "Zur Startseite"), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen</li>
 <li>oder Zielseite ändern (z.B. zur Waiting-Seite)</li>
 </ul>
 <li>Screenshots eventuell blockieren (aus Datenschutzgründen)</li>
