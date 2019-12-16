@@ -14,5 +14,6 @@ Bei der Evaluation sind wir auf diverse Bugs, vor allem bei IOS-Geräten, aufmer
 <li>Wenn Audioaufnahme bei Öffnen der Seite nicht automatisch startet (Bug bereits identifiziert und in Bearbeitung) funktioniert der Pause/Play Button nicht richtig</li>
 <li>Nach gewisser Zeit (etwa 3 Minuten, muss noch genauer getestet werden), wenn sich das Smartphone im Tastensperre-Modus befindet (vermutlich, wenn das Smartphone in den Standby-Modus wechselt)bricht die Verbindung zum MQTT-Server ab und wird nicht neu hergestellt </li>
 <li> Microcontroller brechen in seltenen Fällen nach gewisser Zeit der Inaktivität die Verbindung zum MQTT-Server ab </li>
+<li> Während bei der Desktop-App von Mozilla Firefox die Verbindung zum MQTT-Server nicht funktioniert, funktioniert diese bei der mobilen Version des Browsers hervorragend </li>
 </ul>
 
