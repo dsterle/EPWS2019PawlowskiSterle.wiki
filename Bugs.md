@@ -7,7 +7,7 @@ Bei der Evaluation sind wir auf diverse Bugs, vor allem bei IOS-Geräten, aufmer
 <li>:arrow_left: ("zurück") Button beendet Abspielen der aktuellen Audioaufnahme nicht zuverlässig</li>
 <li>Wechsel zwischen Gemälden lässt mehrere Audioaufnahmen gleichzeitig abspielen</li>
 <ul><li>Anschließend funktioniert die Website gar nicht mehr</li></ul>
-<li>Wenn beim Gemälde ganz nach unten gescrollt wird, ist überlagert der Play/Pause Button das Lautsprecher Icon der Ausstellungsgeschichtey</li>
+<li>Wenn beim Gemälde ganz nach unten gescrollt wird, ist überlagert der Play/Pause Button das Lautsprecher Icon der Ausstellungsgeschichte (nur bei bestimmten IOS-Geräten)</li>
 </ul>
 <li>Bei der Audioaufnahme "Material/Technik" wird "Malerei/Technik" gesagt</li>
 <li>Nutzer kann in Bild des Gemäldes rein zoomen, allerdings nur, während dieser am Sliden ist</li>
