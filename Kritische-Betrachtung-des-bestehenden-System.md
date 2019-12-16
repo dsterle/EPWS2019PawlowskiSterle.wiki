@@ -12,7 +12,7 @@ https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Worum-geht-es%3F/_edit
 
 # Mögliche Alternativen
 
-Mithilfe der Technik Brainstorming und eine betrachten diverser, ähnlicher Systeme haben sich folgende Alternativen über die Erstellung eines digitalen Museumsführers ergeben:
+Mithilfe der Technik Brainstorming und dem Betrachten diverser, ähnlicher Systeme haben sich folgende Alternativen über die Erstellung eines digitalen Museumsführers ergeben:
 
 ## Speziell entwickelte Hardware
 
