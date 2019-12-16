@@ -2,7 +2,7 @@
 
 ### Wertung / Interpretation der Ergebnisse
 
-Aufgrund der geringen Anzahl an Testpersonen, ist eine Interpretation, beziehungsweise Analyse der Evaluationsergebnisse relativ schwierig. Trotzdem haben wir die Ergebnisse folgendermaßen interpretiert:<br>
+Aufgrund der geringen Anzahl an Testpersonen (14), ist eine Interpretation, beziehungsweise Analyse der Evaluationsergebnisse relativ schwierig. Trotzdem haben wir die Ergebnisse folgendermaßen interpretiert:<br>
 <ul>
 <li> <b>"Keine Angabe" als Antwort auf eine Aussage:</b>
 <ul>
