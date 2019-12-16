@@ -18,13 +18,13 @@ Mithilfe der Technik Brainstorming und dem Betrachten diverser, ähnlicher Syste
 
 In vielen Museen werden speziell entwickelte Hardware-Geräte inklusive Kopfhörer ausgeteilt, auf denen man eine Nummer o.Ä. eintippen muss, die man ebenfalls auf den Ausstellungsstücken findet. Anschließend wird eine Audiodatei über das gewünschte Kunstwerk abgespielt.
 
-> Diese Alternative stimmt nicht mit unserer Idee überein, da die Anwendnung nicht auf dem Smartphone des Nutzers bedient wird, sondern auf einem speziell für diesen Anwendnungsfall entwickelten Gerät. Wir haben uns gegen diese ALternative entschieden, da die User Experience des Nutzers auf seinem eigenen Device deutlich positiver ist.
+> Diese Alternative stimmt nicht mit unserer Idee überein, da die Anwendung nicht auf dem Smartphone des Nutzers bedient wird, sondern auf einem speziell für diesen Anwendungsfall entwickelten Gerät. Wir haben uns gegen diese Alternative entschieden, da die User Experience des Nutzers auf seinem eigenen Device deutlich positiver ist. Unser Ziel ist es dem Nutzer möglichst wenige Dinge geben zu müssen, so dass dieser die Möglichkeit hat sein eigenes Device, oder auch seine eigenen Kopfhörer zu verwenden.
 
 ## Native App mit Bluetooth Beacons
 
 Eine weitere Alternative wäre die Umsetzung einer App und eine Standortermittlung mithilfe von Bluetooth Beacons. Sobald der Nutzer in die Nähe eines Ausstellungsstücks geht, werden dem Nutzer die Informationen über dieses bereitgestellt.
 
-> Die Umsetzung mithilfe von Bluetooth Beacons war eine der ersten Ideen, die wir in den Anfängen des Projekts hatten. Wir haben uns letztendlich doch dagegen entschieden, da die INstallationen einer nativen App auf dem Smartphone mit sehr großem Aufwand verbunden ist und diese lediglich bei dem Besuch in dem Museum benutzt werden kann.
+> Die Umsetzung mithilfe von Bluetooth Beacons war eine der ersten Ideen, die wir in den Anfängen des Projekts hatten. Wir haben uns letztendlich doch dagegen entschieden, da die Installation einer nativen App auf dem Smartphone mit sehr großem Aufwand verbunden ist und diese lediglich bei dem Besuch in dem Museum benutzt werden kann. Weiterhin kann die Raumgestaltung, insbesondere, wenn die Gemälde zu nah aneinander platziert sind, können diverse Komplikationen sowohl bei der Installation des Systems in das Museum, als auch bei der Nutzung des Systems auftauchen.
 
 ## Web App mit Bluetooth
 
@@ -36,7 +36,7 @@ Diese Idee unterscheidet sich von der vorigen lediglich darin, keine native App 
 
 Diese Alternative beschreibt die Idee in die Nähe jedes Ausstellungsstücks einen QR-Code zu positionieren, der anschließend vom Nutzer gescannt werden kann. Im Browser wird nun ein Link geöffnet, mit welcher das Smartphone des Nutzers auf eine Website gelangt, auf der Informationen über das Kunstwerk angezeigt werden.
 
-> Bei dieser Idee treffen wir auf das große Problem, dass die User Journey sehr umständlich ist. Nach jedem angeschauten Gemälde muss der Nutzer seinen Browser schließen seinen QR-Code Scanner erneut öffnen und auf den gewünschten, neuen QR-Code richten. Des Weiteren verfügt nicht jedes Smartphone über einen QR-Code Scanner und so wäre das System für Nutzer mit einem solchen Smartphone gänzlich unbrauchbar.
+> Bei dieser Idee treffen wir auf das große Problem, dass die User Journey sehr umständlich ist. Nach jedem angeschauten Gemälde muss der Nutzer seinen Browser schließen seinen QR-Code Scanner erneut öffnen und auf den gewünschten, neuen QR-Code richten. Des Weiteren verfügt nicht jedes Smartphone über einen QR-Code Scanner, oder der Nutzer weiß gar nicht, dass ein QR-Code Reader auf dessen Smartphone bereits installiert ist, was zu weiteren Kommunikationsproblemen führen kann.
 
 ## Das aktuelle Sytem mit kleineren Änderungen
 
