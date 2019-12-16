@@ -29,6 +29,7 @@ Nebenperspektive / Evaluation
 * Evaluationsergebnisse
   * [Fragebogen (ISOMetrics)](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Fragebogen-(ISOMetrics))
   * [Quality Interview](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Quality-Interview)
+  * [Bugs](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Bugs)
 
 UI-Design
 
