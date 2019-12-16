@@ -8,7 +8,7 @@ Projektmanagement
 
 * [Projektdokumentation](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Projektdokumentation)
 * [Projektplan](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Projektplan)
-* [Risikoanalyse]()
+* [Risikoanalyse](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Risikoanalyse)
 
 Modellierung
 
