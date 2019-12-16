@@ -26,7 +26,9 @@ Nebenperspektive / Evaluation
 
 * [Warum Mensch-Computer Interaktion?](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Warum-Mensch-Computer-Interaktion%3F)
 * [Evaluationstechnik](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Evaluationstechnik)
-* [Evaluationsergebnisse](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Evaluationsergebnisse)
+* Evaluationsergebnisse
+  * [Fragebogen (ISOMetrics)](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Evaluationsergebnisse)
+  * [Quality Interview](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Quality-Interview)
 
 UI-Design
 
