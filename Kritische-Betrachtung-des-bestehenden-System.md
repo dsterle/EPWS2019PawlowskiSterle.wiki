@@ -36,7 +36,7 @@ Diese Idee unterscheidet sich von der vorigen lediglich darin, keine native App 
 
 Diese Alternative beschreibt die Idee in die Nähe jedes Ausstellungsstücks einen QR-Code zu positionieren, der anschließend vom Nutzer gescannt werden kann. Im Browser wird nun ein Link geöffnet, mit welcher das Smartphone des Nutzers auf eine Website gelangt, auf der Informationen über das Kunstwerk angezeigt werden.
 
-> Bei dieser Idee treffen wir auf das grpße Problem, dass die User Journey sehr umständlich ist. Nach jedem angeschauten Gemälde muss der Nutzer seinen Browser schließen seinen QR-Code Scanner erneut öffnen und auf den gewünschten, neuen QR-Code richten. Des Weiteren verfügt nicht jedes Smartphone über einen QR-Code Scanner und so wäre das System für Nutzer mit einem solchen Smartphone gänzlich unbrauchbar.
+> Bei dieser Idee treffen wir auf das große Problem, dass die User Journey sehr umständlich ist. Nach jedem angeschauten Gemälde muss der Nutzer seinen Browser schließen seinen QR-Code Scanner erneut öffnen und auf den gewünschten, neuen QR-Code richten. Des Weiteren verfügt nicht jedes Smartphone über einen QR-Code Scanner und so wäre das System für Nutzer mit einem solchen Smartphone gänzlich unbrauchbar.
 
 ## Das aktuelle Sytem mit kleineren Änderungen
 
