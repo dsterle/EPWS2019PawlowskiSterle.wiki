@@ -45,3 +45,9 @@ Diese Alternative beschreibt die Idee in die Nähe jedes Ausstellungsstücks ein
 Eine denkbare Möglichkeit wäre es, dem Nutzer statt eines NFC-Tags einen Microcontroller inklusive NFC-Scanner auszuleihen und an den Ausstellungsstücken einen NFC-Tag anzubringen.
 
 > Der Vorteil hierbei wäre, dass der Nutzer ebenfalls mit seinem Smartphone den NFC-Tag an den Ausstellungsstücken scannen können. Der Nachteil jedoch ist, dass der Microcontroller, den der Nutzer ausgeliehen bekommt wesentlich größer und undhandlicher sein wird als ein NFC-Tag von der Größe eines Chips oder einer Karte. Des Weiteren müssen die Microcontroller mit einer Batterie versehen und augeladen werden und so kann es passieren, dass während der Benutzung ein Controller leer wird, was sich sehr negativ auf die User Experience auswirkt. Außerdem möchten wir in unserem System dem Nutzer den Gegenstand in die Hand geben, bei dem am wenigsten kaputt gehen kann.
+
+### Alle Informationen über Gemälde per MQTT schicken
+
+Alternativ zu dem bisherigen System, könnte man ebenfalls einfach alle Informationen über das gewünschte Gemälde per MQTT zu schicken, statt nur der ID des Gemäldes, wie es aktuell der Fall ist.
+
+> Auf den ersten Blick mag diese Lösung naheliegender sein, als die ID des Gemäldes über MQTT zu schicken und dann noch eine Request an eine Datenbank aus dem Frontend des Nutzers heraus zu machen. Das Problem ist jedoch, dass die Daten so auf den einzelnen Microcontrollern gespeichert werden müssten. Möchte man diese Daten also verändern, so muss man auf ALLE Microcontroller ein neues Programm kompilieren, was bei hunderten von Ausstellungsstücken mit einem sehr hohen Aufwand verbunden ist. Aus diesem Grund haben wir uns dazu entschieden, die Übergabe der ID per MQTT und das Anfragen nach den jeweiligen Informationen des Gemäldes voneinander zu entkoppeln, um eine möglichst hohe Flexibilität zu gewährleisten.
