@@ -1,5 +1,3 @@
-![Risikoanalyse](https://github.com/dsterle/EPWS2019PawlowskiSterle/blob/master/_material/Risikoanalyse.pdf)
-
 | ID | Problem | Mögliche Folgen | Art des Risiko | Auftrittswahrscheinlichkeit | Folgen-Bewertung | Entdeckungswahrscheinlichkeit | Risikoprioritätszahl |
 |:---|:---|:---|:---|:---|:---|:---|:---|
 | 1 | Performance-Probleme | Usability verschlechtert sich | Produktrisiko | 5 | 4 | 6 | 120 |
