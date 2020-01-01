@@ -54,12 +54,12 @@ Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisie
 
 ### Kategorien
 
-* **Wechsel zwischen Gemälden / Pages 18**
+* <details><summary>**Wechsel zwischen Gemälden / Pages 18**</summary>
   * Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) 6
   * Manche Nutzer dachten der :arrow_left: ("zurück") Button führt sie zur Waiting-Seite, allerdings führt dieser zur Startseite 6
   * :arrow_left: ("zurück") Button überarbeiten 6
   * Icon ändern, (z.B. zu :negative_squared_cross_mark: oder "Zur Startseite"), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen
-  * oder Zielseite ändern (z.B. zur Waiting-Seite)
+  * oder Zielseite ändern (z.B. zur Waiting-Seite)</details>
 * **Einstellungen (Layout / Farben, Modi, Sprache, Audios) 21**
 * **Verlauf 2**
 * **Hilfe / Unterstützung 9**
