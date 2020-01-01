@@ -54,15 +54,6 @@ Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisie
 
 ### Kategorien
 
-<details><summary><b>Wechsel zwischen Gemälden / Pages 18</b></summary>
-<ul>
-  <li> Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) 6 </li>
-  <li> Manche Nutzer dachten der :arrow_left: ("zurück") Button führt sie zur Waiting-Seite, allerdings führt dieser zur Startseite 6 </li>
-  <li> :arrow_left: ("zurück") Button überarbeiten 6 </li>
-  <li> Icon ändern, (z.B. zu :negative_squared_cross_mark: oder "Zur Startseite"), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen </li>
-  <li> oder Zielseite ändern (z.B. zur Waiting-Seite)</li>
-</ul>
-</details>
 <details><summary><b>Einstellungen 21</b></summary>
 <ul>
   <li> Layout (z.B. Schriftgröße, Anzeige bestimmter Kategorien) 4 </li>
@@ -72,22 +63,15 @@ Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisie
   <li> Verschiedene Modi (Laie, Experte etc.) 5 </li>
   <li> Sprache (mit Flaggensymbol zum internationalen Verständnis) 3 </li>
 </ul></details>
-<details><summary><b>Verlauf 2</b></summary>
-<ul><li>Ein Verlauf, der Auskunft über die bereits angesehenen Gemälde gibt</li></ul></details>
-<details><summary><b>Hilfe / Unterstützung 9</b></summary>
+<details><summary><b>Wechsel zwischen Gemälden / Pages 18</b></summary>
 <ul>
-  <li> Auskunft über Dauer der Audioaufnahmen 1 </li>
-  <li> Auskunft über geschätzte Lesedauer der Texte 1 </li>
-  <li> Hilfebutton bei Problemen 2 </li>
-  <li> Unklarheit über manche Begriffe (z.B. Provenienz) 2 </li>
-  <li> Infobutton, (z.B. neben Provenienz für Nutzer, die den Begriff nicht kennen) 2 </li>
-  <li> Tutorial für Nutzung des Systems 1 </li>
-</ul></details>
-<details><summary><b>Hinweise / Fehlermeldungen 3</b></summary>
-<ul>
-  <li> Hinweis für Einsatz von Kopfhörern 1 </li>
-  <li> Bei Fehlermeldungen, Auskunft über Möglichkeiten zur Fehlerbehebung 2 </li>
-</ul></details>
+  <li> Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) 6 </li>
+  <li> Manche Nutzer dachten der :arrow_left: ("zurück") Button führt sie zur Waiting-Seite, allerdings führt dieser zur Startseite 6 </li>
+  <li> :arrow_left: ("zurück") Button überarbeiten 6 </li>
+  <li> Icon ändern, (z.B. zu :negative_squared_cross_mark: oder "Zur Startseite"), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen </li>
+  <li> oder Zielseite ändern (z.B. zur Waiting-Seite)</li>
+</ul>
+</details>
 <details><summary><b>Gemäldeansicht 11</b></summary>
 <ul>
   <li> Unterpunkt bei Gemälden für zusammenhängende Bilder 1 </li>
@@ -109,9 +93,25 @@ Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisie
   <li> Pause/Play Button zeigt nach Beendigung der letzten Audioaufnahme immer noch an, dass eine Audioaufnahme pausiert werden kann (obwohl keine mehr läuft) 1 </li>
   <li> Manche Nutzer haben intuitiv auf das Lautsprecher-Icon getippt, anstatt auf den Pause/Play Button (da dieser erst danach aufgefallen ist) um Audioaufnahme zu pausieren 2 </li>
 </ul></details>
+<details><summary><b>Hinweise / Fehlermeldungen 3</b></summary>
+<ul>
+  <li> Hinweis für Einsatz von Kopfhörern 1 </li>
+  <li> Bei Fehlermeldungen, Auskunft über Möglichkeiten zur Fehlerbehebung 2 </li>
+</ul></details>
 <details><summary><b>Sonstiges 3</b></summary>
 <ul>
   <li> Anstatt Chip-Nummer einzugeben oder QR-Code zu lesen, Chip an NFC-fähigem Handy halten zu können, um auf Waiting Seite zu kommen 1 </li>
   <li> Screenshots eventuell blockieren (aus Datenschutzgründen) 1 </li>
   <li> Hauptmenü-Seite mit Überblick über alle Möglichkeiten (eventuell Waiting-Seite zur Hauptmenü-Seite überarbeiten) </li>
+</ul></details>
+<details><summary><b>Verlauf 2</b></summary>
+<ul><li>Ein Verlauf, der Auskunft über die bereits angesehenen Gemälde gibt</li></ul></details>
+<details><summary><b>Hilfe / Unterstützung 9</b></summary>
+<ul>
+  <li> Auskunft über Dauer der Audioaufnahmen 1 </li>
+  <li> Auskunft über geschätzte Lesedauer der Texte 1 </li>
+  <li> Hilfebutton bei Problemen 2 </li>
+  <li> Unklarheit über manche Begriffe (z.B. Provenienz) 2 </li>
+  <li> Infobutton, (z.B. neben Provenienz für Nutzer, die den Begriff nicht kennen) 2 </li>
+  <li> Tutorial für Nutzung des Systems 1 </li>
 </ul></details>
