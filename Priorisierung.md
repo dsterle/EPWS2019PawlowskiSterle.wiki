@@ -1,4 +1,4 @@
-Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderungen der befragten Nutzer umsetzen können, priorisieren wir bestimmte Anforderungen. Zunächst einmal nach der Anzahl der Nutzer, die die gleiche Anforderung benannt haben: <br>
+Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderungen der befragten Nutzer umsetzen können, priorisieren wir bestimmte Anforderungen. Zunächst einmal wird hinter jeder Anforderung die Anzahl der Nutzer geschrieben, die diese benannt haben: <br>
 
 ### Negativ: <br>
 * Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) 6
