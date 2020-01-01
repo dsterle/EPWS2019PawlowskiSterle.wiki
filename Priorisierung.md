@@ -50,7 +50,7 @@ Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderung
 * Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) 1
 <br> <br>
 
-Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisiert, da das Entwickeln einer Anforderung möglicherweise mit einer anderen zusammenhängt. Zudem gab es zwei Ziele bei der Evaluation, fehlende Anforderungen/Bugs identifzieren und das System anhand der  Gestaltungsgrundsätze nach der ISO 9241-110 überprüfen. Daher werden die Kategorien zusätzlich mit dem entsprechenden Gestaltungsgrundsatz versehen, den sie verbessert. Vor allem zu berücksichtigen sind dabei die Gestaltungsgrundsätze, bei denen das System nicht sehr gut abgeschnitten hat (Individualisierbarkeit, Selbstbeschreibungsfähigkeit, Steuerbarkeit und eventuell Fehlerrobustheit, wobei dieser Grundsatz auf unser System nicht gut angewandt werden kann)::<br>
+Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisiert, da das Entwickeln einer Anforderung möglicherweise mit einer anderen zusammenhängt. Zudem gab es zwei Ziele bei der Evaluation, fehlende Anforderungen/Bugs identifzieren und das System anhand der  Gestaltungsgrundsätze nach der ISO 9241-110 überprüfen. Daher werden die Kategorien zusätzlich mit dem entsprechenden Gestaltungsgrundsatz versehen, den diese verbessert. Vor allem zu berücksichtigen sind dabei die Gestaltungsgrundsätze, bei denen das System nicht sehr gut abgeschnitten hat (Individualisierbarkeit, Selbstbeschreibungsfähigkeit, Steuerbarkeit und eventuell Fehlerrobustheit, wobei dieser Grundsatz auf unser System nicht gut angewandt werden kann)::<br>
 
 ### Kategorien
 
