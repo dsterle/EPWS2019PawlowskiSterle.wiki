@@ -49,6 +49,7 @@ Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderung
 * Farbanpassung bei Play/Pause Button --> Standardfarbe bei Play und ausgegraut bei Pause 1
 * Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) 1
 <br> <br>
+
 Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisiert, da das Entwickeln einer Anforderung möglicherweise mit einer anderen zusammenhängt:<br>
 
 ### Kategorien
