@@ -54,42 +54,64 @@ Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisie
 
 ### Kategorien
 
-* <details><summary>**Wechsel zwischen Gemälden / Pages 18**</summary>
-  * Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) 6
-  * Manche Nutzer dachten der :arrow_left: ("zurück") Button führt sie zur Waiting-Seite, allerdings führt dieser zur Startseite 6
-  * :arrow_left: ("zurück") Button überarbeiten 6
-  * Icon ändern, (z.B. zu :negative_squared_cross_mark: oder "Zur Startseite"), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen
-  * oder Zielseite ändern (z.B. zur Waiting-Seite)</details>
-* **Einstellungen (Layout / Farben, Modi, Sprache, Audios) 21**
-* **Verlauf 2**
-* **Hilfe / Unterstützung 9**
-  * Auskunft über Dauer der Audioaufnahmen 1
-  * Auskunft über geschätzte Lesedauer der Texte 1
-  * Hilfebutton bei Problemen 2
-  * Unklarheit über manche Begriffe (z.B. Provenienz) 2
-  * Infobutton, (z.B. neben Provenienz für Nutzer, die den Begriff nicht kennen) 2
-  * Tutorial für Nutzung des Systems 1
-* **Hinweise / Fehlermeldungen 3**
-  * Hinweis für Einsatz von Kopfhörern 1
-  * Bei Fehlermeldungen, Auskunft über Möglichkeiten zur Fehlerbehebung 2
-* **Gemäldeansicht 11**
-  * Unterpunkt bei Gemälden für zusammenhängende Bilder 1
-  * Vollbildansicht des Gemäldes + Zoom-Funktion 2
-  * Mehr Informationen (z.B. über Farbgebung, Geschichte etc.) 4
-  * Informationen über Künstler 2
-  * Bessere Abgrenzung zwischen den Kategorien (z.B. durch Unterstriche) 1
-  * Erklärung der alternativen Ansichten 1
-* **Audios 11**
-  * Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) 1
-  * Farbanpassung bei Play/Pause Button --> Standardfarbe bei Play und ausgegraut bei Pause 1
-  * Lautsprecher-Icon bei Abspielen der Aufnahme ebenfalls färben (wie Titel) 1
-  * Eventuell Text der aktuellen Audioaufnahme automatisch ausklappen 2
-  * Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) 1
-  * Titel und Jahreszahl wird nur einmal abgespielt (kann nicht wiederholt werden) 1
-  * Audio-Slider stört, wenn Nutzer lediglich Text lesen möchte (nur ein Nutzer bemängelte dies, während die anderen Nutzer das Layout (auf den Audio-Slider bezogen) so gut finden) 1
-  * Pause/Play Button zeigt nach Beendigung der letzten Audioaufnahme immer noch an, dass eine Audioaufnahme pausiert werden kann (obwohl keine mehr läuft) 1
-  * Manche Nutzer haben intuitiv auf das Lautsprecher-Icon getippt, anstatt auf den Pause/Play Button (da dieser erst danach aufgefallen ist) um Audioaufnahme zu pausieren 2
-* **Sonstiges 3**
-  * Anstatt Chip-Nummer einzugeben oder QR-Code zu lesen, Chip an NFC-fähigem Handy halten zu können, um auf Waiting Seite zu kommen 1
-  * Screenshots eventuell blockieren (aus Datenschutzgründen) 1
-  * Hauptmenü-Seite mit Überblick über alle Möglichkeiten (eventuell Waiting-Seite zur Hauptmenü-Seite überarbeiten) 1
+<details><summary><b>Wechsel zwischen Gemälden / Pages 18</b></summary>
+<ul>
+  <li> Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) 6 </li>
+  <li> Manche Nutzer dachten der :arrow_left: ("zurück") Button führt sie zur Waiting-Seite, allerdings führt dieser zur Startseite 6 </li>
+  <li> :arrow_left: ("zurück") Button überarbeiten 6 </li>
+  <li> Icon ändern, (z.B. zu :negative_squared_cross_mark: oder "Zur Startseite"), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen </li>
+  <li> oder Zielseite ändern (z.B. zur Waiting-Seite)</li>
+</ul>
+</details>
+<details><summary><b>Einstellungen 21</b></summary>
+<ul>
+  <li> Layout (z.B. Schriftgröße, Anzeige bestimmter Kategorien) 4 </li>
+  <li> Farbgestaltung 1 </li>
+  <li> Dark- / Bright mode 2 </li>
+  <li> Abspielen der Audioaufnahmen automatisch oder manuell 5 </li>
+  <li> Verschiedene Modi (Laie, Experte etc.) 5 </li>
+  <li> Sprache (mit Flaggensymbol zum internationalen Verständnis) 3 </li>
+</ul></details>
+<details><summary><b>Verlauf 2</b></summary>
+<ul><li>Ein Verlauf, der Auskunft über die bereits angesehenen Gemälde gibt</li></ul></details>
+<details><summary><b>Hilfe / Unterstützung 9</b></summary>
+<ul>
+  <li> Auskunft über Dauer der Audioaufnahmen 1 </li>
+  <li> Auskunft über geschätzte Lesedauer der Texte 1 </li>
+  <li> Hilfebutton bei Problemen 2 </li>
+  <li> Unklarheit über manche Begriffe (z.B. Provenienz) 2 </li>
+  <li> Infobutton, (z.B. neben Provenienz für Nutzer, die den Begriff nicht kennen) 2 </li>
+  <li> Tutorial für Nutzung des Systems 1 </li>
+</ul></details>
+<details><summary><b>Hinweise / Fehlermeldungen 3</b></summary>
+<ul>
+  <li> Hinweis für Einsatz von Kopfhörern 1 </li>
+  <li> Bei Fehlermeldungen, Auskunft über Möglichkeiten zur Fehlerbehebung 2 </li>
+</ul></details>
+<details><summary><b>Gemäldeansicht 11</b></summary>
+<ul>
+  <li> Unterpunkt bei Gemälden für zusammenhängende Bilder 1 </li>
+  <li> Vollbildansicht des Gemäldes + Zoom-Funktion 2</li>
+  <li> Mehr Informationen (z.B. über Farbgebung, Geschichte etc.) 4 </li>
+  <li> Informationen über Künstler 2 </li>
+  <li> Bessere Abgrenzung zwischen den Kategorien (z.B. durch Unterstriche) 1 </li>
+  <li> Erklärung der alternativen Ansichten 1 </li>
+</ul></details>
+<details><summary><b>Audios 11</b></summary>
+<ul>
+  <li> Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) 1 </li>
+  <li> Farbanpassung bei Play/Pause Button --> Standardfarbe bei Play und ausgegraut bei Pause 1 </li> 
+  <li> Lautsprecher-Icon bei Abspielen der Aufnahme ebenfalls färben (wie Titel) 1 </li>
+  <li> Eventuell Text der aktuellen Audioaufnahme automatisch ausklappen 2 </li>
+  <li> Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) 1 </li>
+  <li> Titel und Jahreszahl wird nur einmal abgespielt (kann nicht wiederholt werden) 1 </li>
+  <li> Audio-Slider stört, wenn Nutzer lediglich Text lesen möchte (nur ein Nutzer bemängelte dies, während die anderen Nutzer das Layout (auf den Audio-Slider bezogen) so gut finden) 1 </li>
+  <li> Pause/Play Button zeigt nach Beendigung der letzten Audioaufnahme immer noch an, dass eine Audioaufnahme pausiert werden kann (obwohl keine mehr läuft) 1 </li>
+  <li> Manche Nutzer haben intuitiv auf das Lautsprecher-Icon getippt, anstatt auf den Pause/Play Button (da dieser erst danach aufgefallen ist) um Audioaufnahme zu pausieren 2 </li>
+</ul></details>
+<details><summary><b>Sonstiges 3</b></summary>
+<ul>
+  <li> Anstatt Chip-Nummer einzugeben oder QR-Code zu lesen, Chip an NFC-fähigem Handy halten zu können, um auf Waiting Seite zu kommen 1 </li>
+  <li> Screenshots eventuell blockieren (aus Datenschutzgründen) 1 </li>
+  <li> Hauptmenü-Seite mit Überblick über alle Möglichkeiten (eventuell Waiting-Seite zur Hauptmenü-Seite überarbeiten) </li>
+</ul></details>
