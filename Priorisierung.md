@@ -48,8 +48,10 @@ Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderung
 * Bessere Abgrenzung zwischen den Kategorien (z.B. durch Unterstriche) 1
 * Farbanpassung bei Play/Pause Button --> Standardfarbe bei Play und ausgegraut bei Pause 1
 * Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) 1
-<br>
+<br> <br>
 Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisiert, da das Entwickeln einer Anforderung möglicherweise mit einer anderen zusammenhängt:<br>
+
+### Kategorien
 
 * Wechsel zwischen Gemälden / Pages
   * Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) 6
