@@ -15,7 +15,7 @@ Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderung
 
 * Verlauf, der Auskunft über die bereits angesehenen Gemälde gibt 2
 * Einstellungen, in denen man folgendes anpassen kann: 1
-  * Layout (z.B. Schriftgröße, Anzeige bestimmter Kategorien)
+  * Layout (z.B. Schriftgröße, Anzeige bestimmter Kategorien) 4
   * Farbgestaltung 1
   * Dark- / Bright mode 2
   * Abspielen der Audioaufnahmen automatisch oder manuell 5
