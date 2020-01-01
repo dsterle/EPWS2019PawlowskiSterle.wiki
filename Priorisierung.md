@@ -1,5 +1,18 @@
 Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderungen der befragten Nutzer umsetzen können, priorisieren wir bestimmte Anforderungen. Zunächst einmal nach der Anzahl der Nutzer, die die gleiche Anforderung benannt haben: <br>
 
+### Negativ: <br>
+* Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite)
+* Manche Informationen für Laien uninteressant
+* Manche Nutzer dachten der :arrow_left: ("zurück") Button führt sie zur Waiting-Seite, allerdings führt dieser zur Startseite
+* Titel und Jahreszahl wird nur einmal abgespielt (kann nicht wiederholt werden)
+* Audio-Slider stört, wenn Nutzer lediglich Text lesen möchte (nur ein Nutzer bemängelte dies, während die anderen Nutzer das Layout (auf den Audio-Slider bezogen) so gut finden)
+* Pause/Play Button zeigt nach Beendigung der letzten Audioaufnahme immer noch an, dass eine Audioaufnahme pausiert werden kann (obwohl keine mehr läuft)
+* Manche Nutzer haben intuitiv auf das Lautsprecher-Icon getippt, anstatt auf den Pause/Play Button (da dieser erst danach aufgefallen ist) um Audioaufnahme zu pausieren
+* Nicht sofort klar, dass Texte ausklappbar sind (lediglich für 2 Testpersonen unklar)
+* Unklarheit über manche Begriffe (z.B. Provenienz)
+
+### Neue Anforderungen
+
 * Verlauf, der Auskunft über die bereits angesehenen Gemälde gibt
 * Einstellungen, in denen man folgendes anpassen kann:
   * Layout (z.B. Schriftgröße, Anzeige bestimmter Kategorien)
