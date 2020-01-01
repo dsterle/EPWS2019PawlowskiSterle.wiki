@@ -79,4 +79,5 @@
 <li>Lautsprecher-Icon bei Abspielen der Aufnahme ebenfalls färben (wie Titel)</li>
 <li>Bessere Abgrenzung zwischen den Kategorien (z.B. durch Unterstriche)</li>
 <li>Farbanpassung bei Play/Pause Button --> Standardfarbe bei Play und ausgegraut bei Pause</li>
+<li>Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios)</li>
 </ul>
