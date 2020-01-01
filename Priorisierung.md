@@ -93,6 +93,15 @@ Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisie
   <li> Pause/Play Button zeigt nach Beendigung der letzten Audioaufnahme immer noch an, dass eine Audioaufnahme pausiert werden kann (obwohl keine mehr läuft) 1 </li>
   <li> Manche Nutzer haben intuitiv auf das Lautsprecher-Icon getippt, anstatt auf den Pause/Play Button (da dieser erst danach aufgefallen ist) um Audioaufnahme zu pausieren 2 </li>
 </ul></details>
+<details><summary><b>Hilfe / Unterstützung 9</b></summary>
+<ul>
+  <li> Auskunft über Dauer der Audioaufnahmen 1 </li>
+  <li> Auskunft über geschätzte Lesedauer der Texte 1 </li>
+  <li> Hilfebutton bei Problemen 2 </li>
+  <li> Unklarheit über manche Begriffe (z.B. Provenienz) 2 </li>
+  <li> Infobutton, (z.B. neben Provenienz für Nutzer, die den Begriff nicht kennen) 2 </li>
+  <li> Tutorial für Nutzung des Systems 1 </li>
+</ul></details>
 <details><summary><b>Hinweise / Fehlermeldungen 3</b></summary>
 <ul>
   <li> Hinweis für Einsatz von Kopfhörern 1 </li>
@@ -106,12 +115,3 @@ Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisie
 </ul></details>
 <details><summary><b>Verlauf 2</b></summary>
 <ul><li>Ein Verlauf, der Auskunft über die bereits angesehenen Gemälde gibt</li></ul></details>
-<details><summary><b>Hilfe / Unterstützung 9</b></summary>
-<ul>
-  <li> Auskunft über Dauer der Audioaufnahmen 1 </li>
-  <li> Auskunft über geschätzte Lesedauer der Texte 1 </li>
-  <li> Hilfebutton bei Problemen 2 </li>
-  <li> Unklarheit über manche Begriffe (z.B. Provenienz) 2 </li>
-  <li> Infobutton, (z.B. neben Provenienz für Nutzer, die den Begriff nicht kennen) 2 </li>
-  <li> Tutorial für Nutzung des Systems 1 </li>
-</ul></details>
