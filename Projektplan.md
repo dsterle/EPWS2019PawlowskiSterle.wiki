@@ -13,3 +13,4 @@
 | Einführungs-Screens in das System<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/41| 2 | 2 Tage | DS | :wrench: |
 | Einstellungen<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/42 | 2 | 3 Tage | DS | :wrench: |
 | Verlauf<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/56 | 2 | 2 Tage | HP | :wrench: |
+| Gemäldeansicht | 2 | 2 Tage | DS | :wrench: |
