@@ -1,15 +1,18 @@
 Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderungen der befragten Nutzer umsetzen können, priorisieren wir bestimmte Anforderungen. Zunächst einmal wird hinter jeder Anforderung die Anzahl der Nutzer geschrieben, die diese benannt haben: <br>
 
 ### Negativ: <br>
-* Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) 6
-* Manche Informationen für Laien uninteressant 4
-* Manche Nutzer dachten der :arrow_left: ("zurück") Button führt sie zur Waiting-Seite, allerdings führt dieser zur Startseite 6
-* Titel und Jahreszahl wird nur einmal abgespielt (kann nicht wiederholt werden) 1
-* Audio-Slider stört, wenn Nutzer lediglich Text lesen möchte (nur ein Nutzer bemängelte dies, während die anderen Nutzer das Layout (auf den Audio-Slider bezogen) so gut finden) 1
-* Pause/Play Button zeigt nach Beendigung der letzten Audioaufnahme immer noch an, dass eine Audioaufnahme pausiert werden kann (obwohl keine mehr läuft) 1
-* Manche Nutzer haben intuitiv auf das Lautsprecher-Icon getippt, anstatt auf den Pause/Play Button (da dieser erst danach aufgefallen ist) um Audioaufnahme zu pausieren 2
-* Nicht sofort klar, dass Texte ausklappbar sind (lediglich für 2 Testpersonen unklar) 2
-* Unklarheit über manche Begriffe (z.B. Provenienz) 2
+
+| Aspekt | Anzahl der Personen, die sich diesen Aspekt gewünscht haben |
+|:---|:---|
+| Nicht klar, dass Wechsel zwischen Gemälden jederzeit möglich ist (nicht nur auf der Waiting-Seite) | 6 |
+| Manche Informationen für Laien uninteressant | 4 |
+| Manche Nutzer dachten der :arrow_left: ("zurück") Button führt sie zur Waiting-Seite, allerdings führt dieser zur Startseite | 6 |
+| Titel und Jahreszahl wird nur einmal abgespielt (kann nicht wiederholt werden) | 1 |
+| Audio-Slider stört, wenn Nutzer lediglich Text lesen möchte (nur ein Nutzer bemängelte dies, während die anderen Nutzer das Layout (auf den Audio-Slider bezogen) so gut finden) | 1 |
+| Pause/Play Button zeigt nach Beendigung der letzten Audioaufnahme immer noch an, dass eine Audioaufnahme pausiert werden kann (obwohl keine mehr läuft) | 1 |
+| Manche Nutzer haben intuitiv auf das Lautsprecher-Icon getippt, anstatt auf den Pause/Play Button (da dieser erst danach aufgefallen ist) um Audioaufnahme zu pausieren | 2 |
+| Nicht sofort klar, dass Texte ausklappbar sind (lediglich für 2 Testpersonen unklar) | 2 |
+| Unklarheit über manche Begriffe (z.B. Provenienz) | 2 |
 
 ### Neue Anforderungen
 
