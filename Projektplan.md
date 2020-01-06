@@ -2,7 +2,6 @@
 |:---|:---|:---|:---|:---|
 | Alternative Ansichten<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/39 | 46 | 2 Tage | HP |  :heavy_check_mark: |
 | Dark Theme<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/48 | 47 | 2 Tage | HP | :heavy_check_mark: |
-| Database<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/35 | 49 | 5 Tage | HP/DS | :wrench: |
 | Benutzer-Evaluation<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/46 | 49 | 5 Tage | HP/DS | :heavy_check_mark: |
 | Experten-Evaluation<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/47 | 49 | 2 Tage | DS | :x: |
 | Analyse des bestehenden Systems<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Anaylse-des-bestehenden-Systems | 49 | 1 Tag | HP/DS | :wrench: |
@@ -10,7 +9,9 @@
 | Firefox-Bugfixing<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/45 | 51 | 3 Tage | HP/DS |
 | PWA<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/33 | 51 | 1 Tag | HP | :x: <br> Keine Priorität|
 | Verschiedene Modi<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/40<br>Hängt von Evaluation ab | 52 | 2 Tage | HP/DS | :x: <br>Teil von Einstellungen |
+| Database<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/35 | 2 | 5 Tage | HP/DS | :wrench: |
 | Einführungs-Screens in das System<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/41| 2 | 2 Tage | DS | :wrench: |
 | Einstellungen<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/42 | 2 | 3 Tage | DS | :wrench: |
 | Verlauf<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/56 | 2 | 2 Tage | HP | :wrench: |
 | Gemäldeansicht | 2 | 2 Tage | DS | :wrench: |
+| Definiton von Marktreife | 2 | 1 Tag | HP | :wrench: |
