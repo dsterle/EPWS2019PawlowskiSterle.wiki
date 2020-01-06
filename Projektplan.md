@@ -10,5 +10,5 @@
 | Firefox-Bugfixing<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/45 | 51 | 3 Tage | HP/DS |
 | PWA<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/33 | 51 | 1 Tag | HP | :x: <br> Keine Priorität|
 | Verschiedene Modi<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/40<br>Hängt von Evaluation ab | 52 | 2 Tage | HP/DS | :x: <br>Teil von Einstellungen |
-| Einführungs-Screens in das System<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/41<br>Hängt von Evaluation ab | 52 | 3 Tage | HP/DS |
-| Einstellungen<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/42 | 2 | 2 Tage | HP/DS |
+| Einführungs-Screens in das System<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/41| 2 | 3 Tage | DS | :wrench: |
+| Einstellungen<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/42 | 2 | 2 Tage | DS | :wrench: |
