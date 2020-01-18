@@ -24,4 +24,5 @@
 | 2 | Einstellungsscreens (Prototyp) | 4 Tage |  |
 | 3 | Tutorial (Prototyp) | 2 Tage |  | 
 | 3 | Recherche über Datenspeicherung (Cookies, Cache etc.) | 1 Tag |  |
+
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
