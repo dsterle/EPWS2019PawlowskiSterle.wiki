@@ -2,7 +2,7 @@
 
 ## Welche Daten müssen nicht in der Datenbank gespeichert werden?
 
-Die Informationen der Künstler und der Gemälde sind für jeden Benutzer gleich und müssen performant geändert werden können. Dann gibt es noch Informationen über das individuelle Verhalten der Nutzer, wie die Einstellungen, der Bilderverlauf oder das zuletzt angesehene Gemälde. Solche Informationen müssen ebenfalls gespeichert werden, damit der Nutzer Zugriff auf diese Informationen hat, selbst nach dem die Website verlassen wurde. Nun stellt sich die Frage, welche Möglichkeiten der Speicherung dieser Daten existieren und welche für unseren Use Case am besten geeignet ist.
+Die Informationen der Künstler und der Gemälde sind für jeden Benutzer gleich und müssen performant geändert werden können, weshalb diese Daten in einer Datenbank auf dem Webserver gespeichert werden sollten. Dann gibt es noch Informationen über das individuelle Verhalten der Nutzer, wie die Einstellungen, der Bilderverlauf oder das zuletzt angesehene Gemälde. Solche Informationen müssen ebenfalls gespeichert werden, damit der Nutzer Zugriff auf diese Informationen hat, selbst nach dem die Website verlassen wurde. Nun stellt sich die Frage, welche Möglichkeiten der Speicherung dieser Daten existieren und welche für unseren Use Case am besten geeignet ist.
 
 ## HTTP-Cookies
 
