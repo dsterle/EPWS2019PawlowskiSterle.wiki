@@ -21,6 +21,7 @@
 | 50 | Auswertung der User tests | 2 Tage |  |
 | 50 | <a href="https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Kritische-Betrachtung-des-bestehenden-System">Kritische Betrachtung des bestehenden Systems</a> und <a href="https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Risikoanalyse">Risikoanalyse</a> | 1 Tag | Um das System besser Einschätzen zu können und möglichst viele Risiken frühzeitig zu erkennen, haben wir uns dazu entschieden dieses nocheinmal aus einem kritischen Blickwinkel zu betrachten und eine Risikoanalyse durchzuführen |
 | 51 | 2. Audit | 1 Tag |  |
-| 2 | Einstellungsscreens | 5 Tage | |
-| 3 | Recherche über Datenspeicherung (Cookies, Cache etc.) | 1 Tag | |
+| 2 | Einstellungsscreens (Prototyp) | 5 Tage |  |
+| 3 | Tutorial (Prototyp) | 2 Tage |  | 
+| 3 | Recherche über Datenspeicherung (Cookies, Cache etc.) | 1 Tag |  |
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
