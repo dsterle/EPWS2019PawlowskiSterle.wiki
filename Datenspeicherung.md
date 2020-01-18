@@ -21,4 +21,4 @@ Weiterhin gibt es die Möglichkeit, dass der Nutzer ein Benutzerprofil anlegt, i
 
 Ein Benutzerprofil ist mit viel Aufwand für den User verbunden (Anmeldedaten eingeben, Email-Verifizierung etc.), was nicht unser Ziel ist. Unser Ziel für den User ist eine einfache und schnelle Bedienung der App, die vor Allem unkompliziert ist.<br>
 Cookies können ähnlich effizient Daten speichern wir der Browser-Cache, jedoch bergen Cookies viele Nachteile im Vergleich zum Cache. Denn Cookies können lediglich Textinformationen speichern, was zukünftige Implementierungen erschweren könnte. Weiterhin muss der Nutzer Cookies akzeptieren, damit diese genutzt werden können, was manche Nutzer eventuell nicht möchten. Außerdem ist der Cache sicherer als Cookies von Angriffen durch Dritte.<br>
-Daher haben wir uns für die lokale Datenspeicherung durch den Browser-Cache entschieden
+Daher haben wir uns für die lokale Datenspeicherung durch den Browser-Cache entschieden.
