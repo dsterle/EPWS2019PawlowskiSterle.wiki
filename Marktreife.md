@@ -21,3 +21,7 @@ Software
 * Backend Serveranwendung: Hier werden die Chips und die jeweiligen Museumsbesucher verwaltet und Daten aus der Datenbank ausgelesen und gespeichert
 * Datenbankmanagementsystem
 * Software für Microcontroller: Hier werden die NFC-Chips ausgelesen, um so die Museumsbesucher zu identifizieren und den jeweiligen Gemälden zuzuordnen
+
+## Zielsetzung
+
+Bezogen auf unsere Zielsetzung, sollen die einzelnen Softwarekomponenten so weit wie möglich entwickelt und evaluiert werden. Hierbei sollen Testkomponenten, wie beispielsweise der Datensatz der einzelnen Gemälde, welcher vorher aus Testzwecken nur ein einzelnes JSON-File war, nun in einen realen Anwendungskontext gebracht werden und in eine Datenbank eingetragen werden. Ein weiterer Fokus soll darauf gelegt werden das System zu evaluieren und die Frontend Anwendung dementsprechend in UI/UX-Design so weit wie möglich zu umzusetzen.
