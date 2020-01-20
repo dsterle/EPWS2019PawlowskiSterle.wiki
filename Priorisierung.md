@@ -16,42 +16,34 @@ Da wir nur ein begrenztes Zeitbudget haben und womöglich nicht alle Anforderung
 
 ### Neue Anforderungen
 
-* Verlauf, der Auskunft über die bereits angesehenen Gemälde gibt 2
-* Einstellungen, in denen man folgendes anpassen kann: 1
-  * Layout (z.B. Schriftgröße, Anzeige bestimmter Kategorien) 4
-  * Farbgestaltung 1
-  * Dark- / Bright mode 2
-  * Abspielen der Audioaufnahmen automatisch oder manuell 5
-  * Verschiedene Modi (Laie, Experte etc.) 5
-  * Sprache (mit Flaggensymbol zum internationalen Verständnis) 3
-* Hinweis für Einsatz von Kopfhörern 1
-* Unterpunkt bei Gemälden für zusammenhängende Bilder 1
-* Auskunft über Dauer der Audioaufnahmen 1
-* Auskunft über geschätzte Lesedauer der Texte 1
-* Bei Fehlermeldungen, Auskunft über Möglichkeiten zur Fehlerbehebung 2
-* :arrow_left: ("zurück") Button überarbeiten 6
-  * Icon ändern, (z.B. zu :negative_squared_cross_mark: oder "Zur Startseite"), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen
-  * oder Zielseite ändern (z.B. zur Waiting-Seite)
-* Screenshots eventuell blockieren (aus Datenschutzgründen) 1
-* Layout ähnlich zum Spotify-Layout anpassen 2
-  * Beim Abspielen von Audioaufnahmen, keine Texte anzeigen oder Ähnliches, nur Funktionalitäten, die für die Nutzung des Audio-Guides notwendig sind
-  * Möglichkeit nach unten zu wischen, um Textansicht zu öffnen
-  * Bild, Titel der aktuellen Audioaufnahme, Play/Pause Button, Dauer unten in einem kleinen Kasten anzeigen
-* Hilfebutton bei Problemen 2
-* Infobutton, (z.B. neben Provenienz für Nutzer, die den Begriff nicht kennen) 2
-* Tutorial für Nutzung des Systems 1
-* Vollbildansicht des Gemäldes + Zoom-Funktion 2
-* Erklärung der alternativen Ansichten 1
-* Mehr Informationen (z.B. über Farbgebung, Geschichte etc.) 4
-* Informationen über Künstler 2
-* Anstatt Chip-Nummer einzugeben oder QR-Code zu lesen, Chip an NFC-fähigem Handy halten zu können, um auf Waiting Seite zu kommen 1
-* Hauptmenü-Seite mit Überblick über alle Möglichkeiten (eventuell Waiting-Seite zur Hauptmenü-Seite überarbeiten) 1
-* Eventuell Text der aktuellen Audioaufnahme automatisch ausklappen 2
-* Lautsprecher-Icon bei Abspielen der Aufnahme ebenfalls färben (wie Titel) 1
-* Bessere Abgrenzung zwischen den Kategorien (z.B. durch Unterstriche) 1
-* Farbanpassung bei Play/Pause Button --> Standardfarbe bei Play und ausgegraut bei Pause 1
-* Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) 1
-<br> <br>
+| Aspekt | Anzahl der Personen, die sich diesen Aspekt gewünscht haben |
+|:---|:---|
+| Verlauf, der Auskunft über die bereits angesehenen Gemälde gibt | 2 |
+| Einstellungen: <br> Layout (z.B. Schriftgröße, Anzeige bestimmter Kategorien) <br> Farbgestaltung <br> Dark- / Bright mode <br> Abspielen der Audioaufnahmen automatisch oder manuell <br> Verschiedene Modi (Laie, Experte etc.) <br> Sprache (mit Flaggensymbol zum internationalen Verständnis) 3 | 1 <br> 4 <br> 1 <br> 2 <br> 5 <br> 5 <br> 3 <br>|
+| Hinweis für Einsatz von Kopfhörern | 1 |
+| Unterpunkt bei Gemälden für zusammenhängende Bilder | 1 |
+| Auskunft über Dauer der Audioaufnahmen | 1 |
+| Auskunft über geschätzte Lesedauer der Texte | 1 |
+| Bei Fehlermeldungen, Auskunft über Möglichkeiten zur Fehlerbehebung | 2 |
+| :arrow_left: ("zurück") Button überarbeiten <br> Icon ändern, (z.B. zu :negative_squared_cross_mark: oder "Zur Startseite"), um Auswirkung (dass der Nutzer zurück zur Startseite kommt) eindeutig zu machen <br> oder Zielseite ändern (z.B. zur Waiting-Seite) | 6 |
+| Screenshots eventuell blockieren (aus Datenschutzgründen) | 1 |
+| Layout ähnlich zum Spotify-Layout anpassen  <br> Beim Abspielen von Audioaufnahmen, keine Texte anzeigen oder Ähnliches, nur Funktionalitäten, die für die Nutzung des Audio-Guides notwendig sind <br> Möglichkeit nach unten zu wischen, um Textansicht zu öffnen <br> Bild, Titel der aktuellen Audioaufnahme, Play/Pause Button, Dauer unten in einem kleinen Kasten anzeigen | 2 |
+| Hilfebutton bei Problemen | 2 |
+| Infobutton, (z.B. neben Provenienz für Nutzer, die den Begriff nicht kennen) | 2 |
+| Tutorial für Nutzung des Systems | 1 |
+| Vollbildansicht des Gemäldes + Zoom-Funktion | 2 |
+| Erklärung der alternativen Ansichten | 1 |
+| Mehr Informationen (z.B. über Farbgebung, Geschichte etc.) | 4 |
+| Informationen über Künstler | 2 |
+| Anstatt Chip-Nummer einzugeben oder QR-Code zu lesen, Chip an NFC-fähigem Handy halten zu können, um auf Waiting Seite zu kommen | 1 |
+| Hauptmenü-Seite mit Überblick über alle Möglichkeiten (eventuell Waiting-Seite zur Hauptmenü-Seite überarbeiten) | 1 |
+| Eventuell Text der aktuellen Audioaufnahme automatisch ausklappen | 2 |
+| Lautsprecher-Icon bei Abspielen der Aufnahme ebenfalls färben (wie Titel) | 1 |
+| Bessere Abgrenzung zwischen den Kategorien (z.B. durch Unterstriche) | 1 |
+| Farbanpassung bei Play/Pause Button --> Standardfarbe bei Play und ausgegraut bei Pause | 1 |
+| Audios sollten pausiert und später an der selben Stelle fortgesetzt werden (selbst nach Start anderer Audios) | 1 |
+
+<br>
 
 Anschließend werden die einzelnen Anforderungen (nach Möglichkeit) kategorisiert, da das Entwickeln einer Anforderung möglicherweise mit einer anderen zusammenhängt. Zudem gab es zwei Ziele bei der Evaluation, fehlende Anforderungen/Bugs identifzieren und das System anhand der  Gestaltungsgrundsätze nach der ISO 9241-110 überprüfen. Daher werden die Kategorien zusätzlich mit dem entsprechenden Gestaltungsgrundsatz versehen, den diese verbessert. Vor allem zu berücksichtigen sind dabei die Gestaltungsgrundsätze, bei denen das System nicht sehr gut abgeschnitten hat (Individualisierbarkeit, Selbstbeschreibungsfähigkeit, Steuerbarkeit und eventuell Fehlerrobustheit, wobei dieser Grundsatz auf unser System nicht gut angewandt werden kann)::<br>
 
