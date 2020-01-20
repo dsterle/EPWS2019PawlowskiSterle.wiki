@@ -1,0 +1,5 @@
+# Fazit
+
+Zu Beginn des Entwicklungsprojekts war es unser Ziel einen marktreifen Prototypen zu erstellen, das heißt...
+Dieses Ziel sollte mithilfe einer benutzerorientierten Evaluation und Weiterentwicklung des, im letzten Semester entstandenen, Proof-of-Concepts erfolgen.
+Dieses Ziel werden wir voraussichtlich nicht vollständig erreichen. Die Evaluation haben wir durchgeführt und ausgewertet. Allerdings haben wir bereits den zeitlichen Umfang, den diese in Anspruch nimmt unterschätzt und damit bereits viel Zeit verloren. Nun befinden wir uns in der Umsetzung der Auswertung der Evaluation, welche diverse Komplikationen mit sich brachte. Da die Nutzer sehr viele nützliche Vorschläge und Anmerkungen bei der Evaluation äußerten, können wir nicht alle Anforderungen umsetzen. Weiterhin mussten bei der Implementierung mancher Funktionen weitere Recherchen betrieben werden, beispielsweise zur lokalen Datenspeicherung. Dies hat ebenfalls zusätzliche Zeit in Anspruch genommen, welche wir zu Beginn nicht vorhergesehen haben. 
