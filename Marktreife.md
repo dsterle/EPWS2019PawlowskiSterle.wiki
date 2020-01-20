@@ -17,6 +17,7 @@ Hardware
 * Falls nötig: Diverse Geräte zur WLAN-Anbindung (Router, Access Point, LAN-Netzwerkkabel, ...)
 
 Software
-* Frontend Anwendung
-* Backend Serveranwendung
-* Software für Microcontroller
+* Frontend Anwendung: Hier läuft die Anwendung, die der Museumsbesucher auf seinem Smartphone öffnet
+* Backend Serveranwendung: Hier werden die Chips und die jeweiligen Museumsbesucher verwaltet und Daten aus der Datenbank ausgelesen und gespeichert
+* Datenbankmanagementsystem
+* Software für Microcontroller: Hier werden die NFC-Chips ausgelesen, um so die Museumsbesucher zu identifizieren und den jeweiligen Gemälden zuzuordnen
