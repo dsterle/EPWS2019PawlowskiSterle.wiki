@@ -41,3 +41,5 @@ UI-Design
 * [Styleguide](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Styleguide)
 * [URLs](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/URLs)
 * [Browser Kompatibilität](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Broswer-Kompatibilit%C3%A4t)
+
+[Fazit](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Fazit-EP)
