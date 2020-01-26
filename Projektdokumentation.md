@@ -26,5 +26,6 @@
 | 3 | Recherche über Datenspeicherung (Cookies, Cache etc.) + Entwicklung von PoC | 1 Tag |  |
 | 3 | Überarbeiten des Entity Relationship Models nach Auswertung der Evaluationsergebnisse | 1 Tag | |
 | 3 | Anlegen einer Datenbank für den Datensatz der einzelnen Gemälde und Einbinden dieser in die GraphQL-API | 2 Tage | |
+| 4 | Verlauf-Funktion (Prototyp) | 1 Tag | |
 
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
