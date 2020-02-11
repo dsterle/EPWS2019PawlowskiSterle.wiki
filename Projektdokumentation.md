@@ -21,11 +21,11 @@
 | 50 | Auswertung der User tests | 2 Tage |  |
 | 50 | <a href="https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Kritische-Betrachtung-des-bestehenden-System">Kritische Betrachtung des bestehenden Systems</a> und <a href="https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Risikoanalyse">Risikoanalyse</a> | 1 Tag | Um das System besser Einschätzen zu können und möglichst viele Risiken frühzeitig zu erkennen, haben wir uns dazu entschieden dieses nocheinmal aus einem kritischen Blickwinkel zu betrachten und eine Risikoanalyse durchzuführen |
 | 51 | 2. Audit | 1 Tag |  |
-| 2 | Einstellungsscreens (Prototyp) | 4 Tage |  |
-| 2 | Tutorial (Prototyp) | 2 Tage |  | 
+| 2 | Einstellungsscreens (Prototyp) | 4 Tage | Ein erstes Layout ist fertiggestellt und implementiert, jedoch funktionieren die meisten Funktionen noch nicht. |
+| 2 | Tutorial (Prototyp) | 2 Tage | Ein erstes Layout ist in Arbeit (jedoch ohne Styleguide). | 
 | 3 | Recherche über Datenspeicherung (Cookies, Cache etc.) + Entwicklung von PoC | 1 Tag |  |
 | 3 | Überarbeiten des Entity Relationship Models nach Auswertung der Evaluationsergebnisse | 1 Tag | |
 | 3 | Anlegen einer Datenbank für den Datensatz der einzelnen Gemälde und Einbinden dieser in die GraphQL-API | 2 Tage | |
-| 4 | Verlauf-Funktion (Prototyp) | 1 Tag | |
+| 4 | Verlauf-Funktion (Prototyp) | 1 Tag | Ein erstes Layout ist fertiggestellt und implementiert, jedoch werden die Gemälde noch nicht richtig gespeichert. |
 
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
