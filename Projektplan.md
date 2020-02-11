@@ -15,6 +15,6 @@
 | Gemäldeansicht | 2 | 2 Tage | DS | :wrench: |
 | Definiton von Marktreife | 2 | 1 Tag | HP | :heavy_check_mark: |
 | Die Einführungs-Screens, in denen das System vorgestellt und erklärt werden soll, sollen ausgearbeitet werden, um dieses für den User besser Nutzbar zu machen | 5 | 3 Tage | HP/DS | :heavy_check_mark: |
-| Das Datenbankmanagementsystem soll um die Verwaltung der NFC-Chips erweitert werden | 5 | 2 Tage | HP | :wrench: |
+| Das Datenbankmanagementsystem soll um die Verwaltung der NFC-Chips erweitert werden | 7 | 3 Tage | HP | :wrench: |
 | Überarbeitung der Einstellungsscreens, diese sind bis dato noch ein erster Prototyp | 6 | 6 Tage | HP/DS | :wrench: |
 | Alternative Ansichten stylen und implementieren</br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/39 | 8 | 2 Tage | HP | :wrench: |
