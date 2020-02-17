@@ -10,7 +10,7 @@
 | PWA<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/33 | 51 | 1 Tag | HP | :x: <br> Keine Priorität|
 | Verschiedene Modi<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/40<br>Hängt von Evaluation ab | 52 | 2 Tage | HP/DS | :x: <br>Teil von Einstellungen |
 | Database<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/35 | 2 | 5 Tage | HP/DS | :heavy_check_mark: |
-| Einstellungen<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/42 | 2 | 3 Tage | DS | :wrench: |
+| Einstellungen<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/42 | 2 | 3 Tage | DS | :heavy_check_mark: |
 | Verlauf<br>https://github.com/dsterle/EPWS2019PawlowskiSterle/issues/56 | 2 | 2 Tage | HP | :heavy_check_mark: |
 | Gemäldeansicht | 2 | 2 Tage | DS | :wrench: |
 | Definiton von Marktreife | 2 | 1 Tag | HP | :heavy_check_mark: |
