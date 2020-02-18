@@ -17,7 +17,7 @@ Modellierung
 * [Stakeholder](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Stakeholder)
 * [Konzept](https://github.com/dsterle/cranach_erweiterte_interaktion/wiki/Konzept)
 * [Kritische Betrachtung des bestehenden Systems](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Kritische-Betrachtung-des-bestehenden-System)
-* [Konkurrenzanalyse](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Konkurrenzanaylse)
+* [Ähnliche-Systeme wie inGuide](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Ähnliche-Systeme-wie-inGuide)
 
 Backend
 
