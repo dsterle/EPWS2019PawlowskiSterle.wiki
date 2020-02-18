@@ -1,5 +1,3 @@
-# Ähnliche Systeme wie inGuide
-
 ## Art Gallery of New South Wales and the John Russell Audio Experience
 - standortbasierte, filmische Audio Tour
 - Originalmusik wird eingebaut  Besucher tauchen in die Welt der Gemälde ein
