@@ -31,7 +31,10 @@
 | 7 | Zoom-funktion in Arbeit jedoch noch fehlerhaft | 1 Tag | Für das Zoomen in die Gemädle soll die Library "Zooming" verwendet werden, jedoch funktioniert diese nicht richtig, wenn sich das Image Tag in einem carousel ("vue-carousel") befindet. Eine eigene Zooming-funktion wurde versucht zu implementieren, gestaltet sich jedoch nur sehr aufwendig und statisch. |
 | 7 | Einstellungsfunktionen funktionieren weitestgehend (ausblenden gewünschter Infos noch nicht richtig) | 2 Tage | Problem: Wenn über die Toolbar die Page gewechselt wird, und man wieder auf das aktuelle Gemälde geht, muss der Slider, die Audio etc. auf der Position sein, wie man die Page verlassen hat (sofern die Audio vorher pausiert wurde, sonst sollte sie weiter laufen). Die Lösung dieses Problems könnte mit dynamischen Components am effizientesten sein (siehe https://vuejs.org/v2/guide/components-dynamic-async.html) Leider bleibt uns vermutlich nicht genug Zeit, um uns dieses Wissen rechtzeitig anzueignen |
 | 7 | Info Button in der head bar funktioniert jetzt | 1 Tag|  |
+| 7 | Erstelung von neuen Icons für die Toolbar | 1 Tag |  |
 | 8 | Zoom-Funktion implementiert, jedoch ohne FullScreen Möglichkeit| 1 Tag | Verschiedene Librarys wurden getestet, eine effiziente Implementierung bedarf jedoch mehr Zeit. Beispiele: https://github.com/akulubala/vue-product-zoomer, https://vuejsexamples.com/a-simple-vuejs-component-for-image-magnifying-product-zooming/, https://github.com/bliblidotcom/vue-h-zoom |
 | 8 | Funktionalität für Such Funktion implementiert, jedoch nur prototypweise (Suche soll aus der Toolbar raus genommen und in die Waiting Page eingebaut werden) | 1 Tag | |
+| 8 | Bildinformationen wie z.B. "Röntgenbild, Schwarzweiß, etc" ist erfolgreich in der Datenbank hinzugefügt und im Frontend implementiert worden | 1 Tag |  |
+| 8 | Implementierung der Backend-Verwaltung von NFC-Chips | 1 Tag |  |
 
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
