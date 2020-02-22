@@ -23,6 +23,7 @@ Backend
 * [Einbindung eines Backend](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Einbindung-eines-Backend)
 * [Entity Relationship Model](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Entity-Relationship-Model)
 * [Datenspeicherung](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Datenspeicherung)
+* [Verwaltung der NFC Chips](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Verwaltung-der-NFC-Chips)
 
 Nebenperspektive / Evaluation
 
