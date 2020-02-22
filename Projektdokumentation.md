@@ -35,6 +35,6 @@
 | 8 | Zoom-Funktion implementiert, jedoch ohne FullScreen Möglichkeit| 1 Tag | Verschiedene Librarys wurden getestet, eine effiziente Implementierung bedarf jedoch mehr Zeit. Beispiele: https://github.com/akulubala/vue-product-zoomer, https://vuejsexamples.com/a-simple-vuejs-component-for-image-magnifying-product-zooming/, https://github.com/bliblidotcom/vue-h-zoom |
 | 8 | Funktionalität für Such Funktion implementiert, jedoch nur prototypweise (Suche soll aus der Toolbar raus genommen und in die Waiting Page eingebaut werden) | 1 Tag | |
 | 8 | Bildinformationen wie z.B. "Röntgenbild, Schwarzweiß, etc" ist erfolgreich in der Datenbank hinzugefügt und im Frontend implementiert worden | 1 Tag |  |
-| 8 | Implementierung der Backend-Verwaltung von NFC-Chips | 1 Tag |  |
+| 8 | Implementierung der Backend-Verwaltung von NFC-Chips | 1 Tag | Wir haben uns dazu entschieden die Backend Verwaltung der NFC-Chips aus dem Projektprozess zu entfernen. Genauere Infos gibt es hier: https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Verwaltung-der-NFC-Chips |
 
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
