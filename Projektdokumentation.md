@@ -26,6 +26,7 @@
 | 3 | Recherche über Datenspeicherung (Cookies, Cache etc.) + Entwicklung von PoC | 1 Tag |  |
 | 3 | Überarbeiten des Entity Relationship Models nach Auswertung der Evaluationsergebnisse | 1 Tag | |
 | 3 | Anlegen einer Datenbank für den Datensatz der einzelnen Gemälde und Einbinden dieser in die GraphQL-API | 2 Tage | |
+| 4 | 3. Audit | 1 Tag |  |
 | 4 | Verlauf-Funktion (Prototyp) | 1 Tag | Ein erstes Layout ist fertiggestellt und implementiert, jedoch werden die Gemälde noch nicht richtig gespeichert. |
 | 6 | Verlauf-Funktion vollständig implementiert | 2 Tage |
 | 7 | Zoom-funktion in Arbeit jedoch noch fehlerhaft | 1 Tag | Für das Zoomen in die Gemädle soll die Library "Zooming" verwendet werden, jedoch funktioniert diese nicht richtig, wenn sich das Image Tag in einem carousel ("vue-carousel") befindet. Eine eigene Zooming-funktion wurde versucht zu implementieren, gestaltet sich jedoch nur sehr aufwendig und statisch. |
