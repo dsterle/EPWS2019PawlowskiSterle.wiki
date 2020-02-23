@@ -34,6 +34,7 @@ Nebenperspektive / Evaluation
   * [Quality Interview](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Quality-Interview)
   * [Bugs](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Bugs)
   * [Priorisierung](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Priorisierung)
+  * [Umgesetztes der Evaluation](https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Umgesetztes-der-Evaluation)
 
 UI-Design
 
