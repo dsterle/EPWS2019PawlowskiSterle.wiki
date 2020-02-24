@@ -9,3 +9,5 @@ Dieses Projekt fand seinen Ursprung im Rahmen des Kurses "Web-Development" im So
 ## Link zur Web Anwendung (aktuell nicht voll funktionsfähig)
 
 http://in-guide-lucas-cranach.herokuapp.com/#/
+
+Man kann sich mit den NFC-Chip Nummern 100, 101 und 102 anmelden.
