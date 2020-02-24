@@ -1,7 +1,15 @@
-# Fazit
+# Fazit zum dritten Audit
 
 Zu Beginn des Entwicklungsprojekts war es unser Ziel einen marktreifen Prototypen zu erstellen, welcher im realen Museumskontext mit den erforderlichen Hardware- und Softwarekomponenten zum Einsatz kommen kann.
 Dieses Ziel sollte mithilfe einer benutzerorientierten Evaluation und Weiterentwicklung des, im letzten Semester entstandenen, Proof-of-Concepts erfolgen.<br> <br>
 Zunächst sei erstmal gesagt, dass sehr viele Anforderungen, die mit der Zielsetzung einhergingen erreicht worden sind, beziehungsweise werden. Dazu gehört die erfolgte Evaluation mit ihrer Auswertung, die Entwicklung eines Webservers und einer Datenbasis und die Umsetzung diverser Anforderungen, die sich aus der Evaluation ergaben. Dennoch kam es zu diversen Komplikationen. Da die Nutzer sehr viele nützliche Vorschläge und Anmerkungen bei der Evaluation äußerten, können wir nicht alle Anforderungen umsetzen. Weiterhin mussten bei der Implementierung mancher Funktionen weitere Recherchen betrieben werden, beispielsweise zur lokalen Datenspeicherung. Dies hat ebenfalls zusätzliche Zeit in Anspruch genommen, welche wir zu Beginn nicht vorhergesehen haben. Die Entwicklung der Verwaltung der Daten im Hintergrund ist sehr weit fortgeschritten, wird jedoch vermutlich nicht die gewünschte Marktreife erreichen, da hierfür noch zu viele Komponenten fehlen, wie die Verwaltung der NFC-Chip Daten oder Aspekte der sicheren und performanten Kommunikation mit dem Frontend. Zudem besteht noch eine unsichere Kommunikation zwischen dem NFC-Lesegerät und dem Frontend. Abgesehen davon bestehen immer noch Probleme bei der Verwendung des System in Verbindung mit IOS-Geräten und dem Mozilla Firefox Browser.
 <br><br>
 Alles in Allem wurden weitreichende Veränderungen und Verbesserungen an dem Proof-of-Concept aus dem letzten Semester entwickelt und diverse neue Erkenntnisse erlangt. Zudem haben wir neue Vorgehensweisen bei der Durchführung eines Projekts gelernt und angewandt, und bereits gelernte Strategien verbessert, wie eine detailierte Projektdokumentation, einen Projektplan oder die Versionskontrolle mit Github. Auch wenn wir unser Ziel nicht vollständig erreichen werden, sind wir in der Entwicklung des Produkts sehr weit gekommen.
+
+# Fazit - 24.02.2020
+
+Nach dem dritten Audit wurden diverse weitere Anforderungen umgesetzt. Dazu gehören ein Tutorial, der Infobutton in der Head Bar, die Optimierung der Tool Bar, die Umsetzung des Verlaufs und der manuellen Suche nach Gemälden, die Verbesserung der Funktionalitäten der Einstellungen usw. (genauere Informationen hierzu entnehmen Sie der Projektdokumentation nach dem dritten Audit). Weiterhin wurden diverse Fehler korrigiert und Verbesserungen durchgeführt. Leider ist es uns trotzdem nicht gelungen die gewünschte Marktreife zu erzielen, da viele Funktionalitäten immer noch auf Basis von Prototypdaten beruhen und weitere Evaluationen beziehungsweise Iterationen durchgeführt werden müssten.
+
+# Die nächsten Schritte
+
+In den nächsten Schritten müsste die Anwendung deployed werden, um den Zugriff der Nutzer zu gewähren. Weiterhin müsste das aktuelle Design und diverse Designfragen (wie z.B. die Beschränkung des Verlaufs) in einer Evaluation weiter geprüft werden. Zudem müssten noch bestehende Bugs mit IOS und dem Mozilla Firefox Browser beseitigt werden.
