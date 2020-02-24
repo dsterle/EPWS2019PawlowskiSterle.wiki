@@ -39,5 +39,6 @@
 | 8 | Implementierung der Backend-Verwaltung von NFC-Chips | 1 Tag | Wir haben uns dazu entschieden die Backend Verwaltung der NFC-Chips aus dem Projektprozess zu entfernen. Genauere Infos gibt es hier: https://github.com/dsterle/EPWS2019PawlowskiSterle/wiki/Verwaltung-der-NFC-Chips |
 | 8 | Re-Design der Einstellungsseiten | 2 Tage | Die Einstellungsscreens waren bisher nur Prototypen, um die jeweiligen Funktionalitäten zu testen. Nun orientieren sich die Screens am Styleguide. |
 | 8 | Floating Action Button überarbeitet und Painting Seite gedebugged | 1 Tag |  |
+| 8 | Such Funktion überarbeitet | 1 Tag | |
 
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
