@@ -40,5 +40,6 @@
 | 8 | Re-Design der Einstellungsseiten | 2 Tage | Die Einstellungsscreens waren bisher nur Prototypen, um die jeweiligen Funktionalitäten zu testen. Nun orientieren sich die Screens am Styleguide. |
 | 8 | Floating Action Button überarbeitet und Painting Seite gedebugged | 1 Tag |  |
 | 8 | Such Funktion überarbeitet | 1 Tag | |
+| 8 | Verlauf Funktion optimiert | 1 Tag | Aktuell wird der Verlauf auf 10 Einträge beschränkt. Eine effiziente Lösung bedarf mehr Zeit und eventuell einer weiteren Evaluation| 
 
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
