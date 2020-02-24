@@ -41,5 +41,6 @@
 | 8 | Floating Action Button überarbeitet und Painting Seite gedebugged | 1 Tag |  |
 | 8 | Such Funktion überarbeitet | 1 Tag | |
 | 8 | Verlauf Funktion optimiert | 1 Tag | Aktuell wird der Verlauf auf 10 Einträge beschränkt. Eine effiziente Lösung bedarf mehr Zeit und eventuell einer weiteren Evaluation| 
+| 8 | Deployment auf Heroku (noch nicht voll funktionsfähig) | 1 Tag | |
 
 Der Aufwand der einzelnen Themen sind grobe Einschätzungen.
