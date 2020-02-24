@@ -15,4 +15,4 @@
 * Sonstiges
 > Ein Hauptmenü wurde zusammen mit der Toolbar eingebaut. Das Blockieren von Screenshots wurde bedacht, jedoch fürs Erste verworfen. Den Chip mit einem NFC-fähigen Handy zu scannen wurde zeitlich nicht geschafft.
 * Verlauf
-> Ein Verlauf wurde implementiert
+> Ein Verlauf wurde implementiert, jedoch muss die Maximalzahl der Einträge und die Benutzerfreundlichkeit in einer weiteren Evaluation erprobt werden. 
